@@ -14,7 +14,7 @@ Schließlich wird eine Karte zufällig aus den üblichen Unokarten ausgewählt u
     - Beginne zunächst mit einem groben Ablauf der wenige, übergeordnete Aktivitäten enthält. Schlüssle dann diese Aktivitäten in je eigenen Diagrammen auf. (Divide et Impera - Methode)  
     - Beachte, dass ein Konzept sicher nicht im ersten Wurf gelingt, sondern es einige Iterationen brauchen wird, um zu einem tragfähigen Plan zu kommen. Jede Version kann dabei die Grundlage für die nächste, verbesserte Version darstellen.
     - ein erster Konzeptentwurf soll zum Praktikum vorliegen. Lasse diesen von den Betreuern prüfen und stelle qualifizierte Fragen dazu.
-    - Sammle deine Diagramme und Text zur Konzeption in einem einzigen PDF-Dokument, das nicht gedreht werden muss um stets die korrekt Ausrichtung zu sehen und stelle dieses Dokument per Link auf deinem Steckbrief zur Verfügung.
+    - Sammle deine Diagramme und Text zur Konzeption in einem einzigen PDF-Dokument, das nicht gedreht werden muss, um stets die korrekt Ausrichtung zu sehen, und stelle dieses Dokument per Link auf deinem Steckbrief zur Verfügung.
 
 ## Implementation
 1. Überprüfe deine Konzeption mit Hilfe einer Implementation.
