@@ -21,8 +21,13 @@ Schließlich wird eine Karte zufällig aus den möglichen Unokarten ausgewählt 
 1. Überlege, welche Strukturen sinnvoll schon in der HTML-Datei angelegt sind, welche im CSS und welche voll dynamisch per TS/JS angelegt werden.
 1. Halte HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. Beachte den "Coding Style" von EIA2.
 
+## Bonusaufgaben
+- Sonderkarten wie Joker, Aussetzen und Nachziehen etc. sind mit im Spiel. Welche Interaktionselemente sind nun zusätzlich erforderlich und wie sollen sie dargestellt sein und funktionieren?
+- Der Nachziehstapel soll tatsächlich aus der Menge der Uno-Karten nach den offiziellen Spielregeln bestehen und durch Nachziehen verbraucht werden. Welche Datenstrukturen sind nun erforderlich und wie werden sie implementiert?
+
 ## Recherchehinweise
 Die folgenden TS/JS-Anweisungen könnten sich je nach Vorgehensweise als nützlich erweisen.
+- setTimeout
 - Math.random
 - Math.floor
 - Array.splice
