@@ -9,12 +9,12 @@ Schließlich wird eine Karte zufällig aus den möglichen Unokarten ausgewählt 
 ## Konzeption
 1. Folge strikt der in den EIA2-Lektionen dargestellten Vorgehensweise: Anwendungsfalldiagramme -> UI-Scribbles -> Aktivitätsdiagramme
 1. Achte darauf, im UI-Scribble gleich die erforderlichen HTML-Elemente und deren Attribute zu notieren. Notieren gegebenenfalls bereits Formateigenschaften, die später in zugehörigen Stylesheets definiert sein können.
-1. Konzipieren Sie das Programm mit Hilfe vollständiger und aussagekräftiger Aktivitätsdiagramme.
-  - Überlege welche Informationen in welcher Form im System gehalten werden. Welche Informationen werden im DOM beschrieben, welche müssen in zusätzlichen Strukturen hinterlegt sein.
-  - Beginnen zunächst mit einem groben Ablauf der wenige, übergeordnete Aktivitäten enthält. Schlüssle dann diese Aktivitäten in je eigenen Diagrammen auf. (Divide et Impera - Methode)  
-  - Beachte, dass ein Konzept sicher nicht im ersten Wurf gelingt, sondern es einige Iterationen brauchen wird, um zu einem tragfähigen Plan zu kommen. Jede Version kann dabei die Grundlage für die nächste, verbesserte Version darstellen.
-  - ein erster Konzeptentwurf soll zum Praktikum vorliegen. Lasse diesen von den Betreuern prüfen und stelle qualifizierte Fragen dazu.
-  - Sammle deine Diagramme und Text zur Konzeption in einem einzigen PDF-Dokument, das nicht gedreht werden muss um stets die korrekt Ausrichtung zu sehen und stelle dieses Dokument per Link auf deinem Steckbrief zur Verfügung.
+1. Konzipiere das Programm mit Hilfe vollständiger und aussagekräftiger Aktivitätsdiagramme.
+    - Überlege welche Informationen in welcher Form im System gehalten werden. Welche Informationen werden im DOM beschrieben, welche müssen in zusätzlichen Strukturen hinterlegt sein.
+    - Beginnen zunächst mit einem groben Ablauf der wenige, übergeordnete Aktivitäten enthält. Schlüssle dann diese Aktivitäten in je eigenen Diagrammen auf. (Divide et Impera - Methode)  
+    - Beachte, dass ein Konzept sicher nicht im ersten Wurf gelingt, sondern es einige Iterationen brauchen wird, um zu einem tragfähigen Plan zu kommen. Jede Version kann dabei die Grundlage für die nächste, verbesserte Version darstellen.
+    - ein erster Konzeptentwurf soll zum Praktikum vorliegen. Lasse diesen von den Betreuern prüfen und stelle qualifizierte Fragen dazu.
+    - Sammle deine Diagramme und Text zur Konzeption in einem einzigen PDF-Dokument, das nicht gedreht werden muss um stets die korrekt Ausrichtung zu sehen und stelle dieses Dokument per Link auf deinem Steckbrief zur Verfügung.
 
 ## Implementation
 1. Überprüfe deine Konzeption mit Hilfe einer Implementation.
@@ -23,7 +23,6 @@ Schließlich wird eine Karte zufällig aus den möglichen Unokarten ausgewählt 
 
 ## Recherchehinweise
 Die folgenden TS/JS-Anweisungen könnten sich je nach Vorgehensweise als nützlich erweisen.
-
 - Math.random
 - Math.floor
 - Array.splice
