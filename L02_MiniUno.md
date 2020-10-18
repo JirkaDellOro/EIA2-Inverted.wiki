@@ -1,5 +1,4 @@
-# Mini-Uno
-
+# Aufgabe
 Konzipiere und implementiere eine rudimentäre Form des Kartenspiels "Uno" für einen Spieler (m/w/d) gegen einen sehr wenig intelligenten Computer. Die darzustellenden und funktionalen Bestandteile sind Ablage- und Nachziehstapel, sowie die Handkarten des Spielers offen, diejenigen des Computers verdeckt.
 
 Nach Aufruf der Webseite kann der Spieler die Anzahl der Handkarten eingeben, die beide Spieler zu Spielbeginn erhalten soll. Nach Bestätigung wird das Bild aufgebaut und der Nachziehstapel so wie die Handkarten dargestellt. Die Handkarten werden dabei zufällig aus der Gesamtmenge der Uno-Karten ausgewählt, zur Vereinfachung ist die Reduktion auf die Zahlenkarten möglich, die Karten zum Nachziehen und Aussetzen kannst Du zunächst ignorieren. Die visuelle Gestaltung der Karten kann somit äußerst schlicht gehalten werden und muss nur aus der Kartenfarbe im Hintergrund und der Zahl bestehen. Andere Gestaltungen sind auch denkbar und erlaubt.
@@ -15,18 +14,15 @@ Schließlich wird eine Karte zufällig aus den möglichen Unokarten ausgewählt 
   - Beginnen zunächst mit einem groben Ablauf der wenige, übergeordnete Aktivitäten enthält. Schlüssle dann diese Aktivitäten in je eigenen Diagrammen auf. (Divide et Impera - Methode)  
   - Beachte, dass ein Konzept sicher nicht im ersten Wurf gelingt, sondern es einige Iterationen brauchen wird, um zu einem tragfähigen Plan zu kommen. Jede Version kann dabei die Grundlage für die nächste, verbesserte Version darstellen.
   - ein erster Konzeptentwurf soll zum Praktikum vorliegen. Lasse diesen von den Betreuern prüfen und stelle qualifizierte Fragen dazu.
+  - Sammle deine Diagramme und Text zur Konzeption in einem einzigen PDF-Dokument, das nicht gedreht werden muss um stets die korrekt Ausrichtung zu sehen und stelle dieses Dokument per Link auf deinem Steckbrief zur Verfügung.
 
 ## Implementation
-1. Beginnen Sie dann mit der Implementation. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. Beachten Sie den Ast "Coding Style" der EIA2-Mindmap. Eine strikte Einhaltung der dort angeführten Regeln ist erforderlich.
+1. Überprüfe deine Konzeption mit Hilfe einer Implementation.
+1. Überlege, welche Strukturen sinnvoll schon in der HTML-Datei angelegt sind, welche im CSS und welche voll dynamisch per TS/JS angelegt werden.
+1. Halte HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. Beachte den "Coding Style" von EIA2.
 
-*Achten Sie darauf, dass Sie nur die vorliegende Aufgabe bearbeiten und nicht schon weiter denken.*
-
-Verlinken Sie das aktualisierte Diagramm aus der letzten Aufgabe, das aktuelle Konzept sowie Ihre (ausführbare) html Datei im Steckbrief. Beim Klick auf den Link sollten die Betreuer direkt auf die oben genannten Dateien weitergeleitet werden, und nicht erst in Ihrem Repository nach der richtigen Datei suchen müssen.
-
-Bezüglich der Umsetzung ist zu beachten, dass der HTML-Code im Wesentlichen nur einen Aufruf eines Scripts enthalten soll, welches dann die Seite aufbaut. Auch eine grundsätzliche Aufteilung von Spielbereichen für Handkarten, Ablage- und Nachziehstapel können in der HTML-Datei definiert sein.
-
-### Recherchehinweise
-Die folgenden TS/JS-Anweisungen könnten sich je nach Ihrer Vorgehensweise als nützlich erweisen.
+## Recherchehinweise
+Die folgenden TS/JS-Anweisungen könnten sich je nach Vorgehensweise als nützlich erweisen.
 
 - Math.random
 - Math.floor
