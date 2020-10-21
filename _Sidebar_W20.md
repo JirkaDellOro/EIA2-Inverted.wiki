@@ -1,9 +1,9 @@
 # Aufgaben W20  
 [L00_Preparation](L00_Preparation)  
 [L01_Boxes](L01_Boxes) 
+[L02_MiniUno](L02_MiniUno)  
 
 <!-- 
-[L02_Sequenzmemory](L02_Sequenzmemory)  
 [L03_Haushaltshilfe:Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Haushaltshilfe:Formular)  
 [L04_Haushaltshilfe:Data](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L04_Haushaltshilfe:Data)  
 [L05_Haushaltshilfe:Client](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L05_Haushaltshilfe:Client)  
