@@ -3,6 +3,7 @@
 [L01_Boxes](L01_Boxes)  
 [L02_MiniUno](L02_MiniUno)  
 [L03_Hexenkessel: Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Hexenkessel:Formular)  
+[L03_Hexenkessel: Datenstruktur](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Hexenkessel:Data)  
 
 <!-- 
 [L03_Haushaltshilfe:Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Haushaltshilfe:Formular)  
