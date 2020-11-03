@@ -3,7 +3,7 @@ Nun hast du bereits einen Zaubertrank-Editor erstellt, der auch hoffentlich in G
 
 Korrigiere zunächst die Funktionalität deines Editors, sofern noch nicht erfüllt ist, dass der Zauberlehrling beliebig viele Anweisungen im Rezept absetzen kann und so eine beliebig komplexe Anweisungsfolge für die Zubereitung eines Trankes definieren kann.
 
-Definiere dann eine Datenstruktur, mit der deine Seite diese Funktionalität beibehalten kann, und gleichzeitig übersichtlich und für andere Nutzer nachvollziehbar ist. Weiterhin sollst du deine Zaubertranke-Editor-Formular mit der entwickelten Datenstruktur teilweise dynamisch generieren lassen. Die Daten sollen in einer separaten Datei definiert sein.  
+Definiere dann eine Datenstruktur, mit der deine Seite diese Funktionalität beibehalten kann, und gleichzeitig übersichtlich und für andere Nutzer nachvollziehbar ist. Weiterhin sollst du deinen Zaubertrank-Editor-Formular mit der entwickelten Datenstruktur teilweise dynamisch generieren lassen. Die Daten sollen in einer separaten Datei definiert sein.  
 Überarbeite deine Konzepte so, dass sie für diese Aufgabe alle nötigen Informationen und Funktionen angeben und arbeitet danach an der Umsetzung.
 
 ## Hinweise
