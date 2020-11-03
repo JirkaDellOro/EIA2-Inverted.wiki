@@ -9,4 +9,4 @@ Definiere dann eine Datenstruktur, mit der deine Seite diese Funktionalität bei
 ## Hinweise
 - Behalte alle deine Eingabeelemente von der letzten Aufgabe bei.
 - Orientiere dich auch hier an der aktuellen Lektion.
-- Wenn du einmal in deinem Code einen logischen Fehler nicht findest, versuch es doch die [Gummi-Enten-Methode](https://rubberduckdebugging.com/), ansonsten frag' im Praktikum oder per Issue nach Hilfe oder erkundige dich bei deinen Betreuern<sup>[1](#1)</sup>
+- Wenn du einmal in deinem Code einen logischen Fehler nicht findest, versuch es doch die [Gummi-Enten-Methode](https://rubberduckdebugging.com/), ansonsten frag' im Praktikum oder per Issue nach Hilfe oder erkundige dich bei deinen Betreuern
