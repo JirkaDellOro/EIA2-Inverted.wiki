@@ -13,7 +13,10 @@ Korrigiere zunächst die Funktionalität deines Editors, sofern noch nicht erfü
 9.    Weiter nach 10 Minuten.
 6.    Füge 50g Mehl hinzu.
 7.    Rühre, bis der Teig glatt ist. 
-8.    Bringe die Temperatur auf 10°C.
+8.    Bringe die Temperatur auf 10°C.  
+
+...   
+
 
 Definiere dann eine Datenstruktur, mit der deine Seite diese Funktionalität beibehalten kann, und gleichzeitig übersichtlich und für andere Nutzer nachvollziehbar ist. Weiterhin sollst du deinen Zaubertrank-Editor-Formular mit der entwickelten Datenstruktur teilweise dynamisch generieren lassen. Die Daten sollen in einer separaten Datei definiert sein.  
 Überarbeite deine Konzepte so, dass sie für diese Aufgabe alle nötigen Informationen und Funktionen angeben und arbeitet danach an der Umsetzung.
