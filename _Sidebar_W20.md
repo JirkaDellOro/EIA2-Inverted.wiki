@@ -4,6 +4,7 @@
 [L02_MiniUno](L02_MiniUno)  
 [L03_Hexenkessel: Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Hexenkessel:Formular)  
 [L04_Hexenkessel: Datenstruktur](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L04_Hexenkessel:Data)  
+[L05_Hexenkessel: Client](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L05_Hexenkessel:Client)  
 
 <!-- 
 [L03_Haushaltshilfe:Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Haushaltshilfe:Formular)  
