@@ -1,0 +1,4 @@
+# Aufgabe  
+Implementiere einen kleinen Server auf Heroku, der das mit deinem Hexenkessel erstellte Rezept entgegen nimmt und als JSON-String wieder zurück schickt. Passe den Client so an, dass er mit diesem Server kommuniziert und die zurückerhaltenen Daten dem Nutzer anzeigt.
+
+Dabei sollen die allgemeinen Informationen zum Rezept wie Name, Wirkungsdauer etc. sowie die Gesamtkosten als einzelne Schlüssel-Werte-Paare versendet werden, das Rezept selbst kann als ein Text mitgeschickt werden, der komplett nur zu einem Schlüssel gehört. Wichtig ist, dass die Daten das vollständige Rezept enthalten, so dass die Hauselfen in Hogwarts es nachkochen können.
