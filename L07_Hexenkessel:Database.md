@@ -1,0 +1,2 @@
+# Aufgabe
+Setze im Internet eine Datenbank als Service auf. Dein Hexenkessel-Server soll die Rezepte der Hogwarts-Schüler abspeichern und wieder auslesen können. Erweitere auch den Client, so dass eine Abfrage verschickt werden kann um gespeicherte Rezepte abzurufen. Die Serverantwort soll aufbereitet und die Anfragen dargestellt werden, so dass die Elfen in Hogwarts die Tränke nachbrauen können.
