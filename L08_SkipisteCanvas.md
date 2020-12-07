@@ -1,9 +1,8 @@
-**Hurra, der Schnee ist da!**
+**Hurra, der Schnee ist da!**  
+Über die folgenden Lektionen hinweg soll eine animierte Grafik entstehen, welche eine belebte Skipiste inklusive Lift, Bäumen, Felsen und weiteren Zierobjekten darstellt. Skifahrer (m/w/d) sollen den Lift nutzen und die Piste befahren, schließlich soll der Betrachter (m/w/d) mit diesen auch interagieren können, indem er sie zu Fall bringt oder mit Schneebällen abwirft oder ähnliches. 
 
 # Aufgabe
-Über die folgenden Lektionen hinweg soll eine interaktive und animierte Grafik entstehen, welche die Vorgänge im Inneren des menschlichen Körpers bei einer COVID-19-Infektion und dem Kampf des Immunsystems dagegen sichtbar macht.  
-
-In diesem ersten Teil soll lediglich ein unbewegtes Bild von einem Algorithmus gezeichnet werden. Im Hintergrund soll unspezifisches Zellgewebe zu sehen sein, beispielsweise aus der Lunge. Im Vordergrund erkennt man gut viele einzelne menschliche Zellen, ggf. im Verbund. In einem Bereich des Bildes ist eine kleine Menge (mindestens 5) Coronaviren zu sehen, in einem anderen Bereich stehen schon Antikörper und Killerzellen bereit. Als Letztes sollen noch unspezifische halbtransparente Partikel aus dem Luft oder Blutstrom über das Bild gestreut werden.
+In diesem ersten Teil soll lediglich ein unbewegtes Bild von einem Algorithmus gezeichnet werden. Im Hintergrund sollen Himmel, Wolken und Sonne sowie die Skipiste zu sehen sein. Im Vordergrund erkennt man die Zierobjekte und viele Skifahrer in bunter Kleidung, die abfahren, am Lifthäuschen anstehen oder gerade den Lift nutzen. Über das ganze Bild werden zum Schluss noch zufällig Schneeflocken verstreut.
 
 Die Größe des Bildes soll für dein Smartphone optimiert sein, sich per CSS aber auch an andere Bildschirme anpassen.
 
