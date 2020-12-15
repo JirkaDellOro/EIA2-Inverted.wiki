@@ -8,6 +8,7 @@
 [L06_Hexenkessel: Server](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L06_Hexenkessel:Server)  
 [L07_Hexenkessel: Database](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L07_Hexenkessel:Database)  
 [L08_Skipiste: Canvas](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L08_Skipiste:Canvas)  
+[L09_Skipiste: Classes](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L09_Skipiste:Classes)  
 
 <!-- 
 [L03_Haushaltshilfe:Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Haushaltshilfe:Formular)  
