@@ -11,3 +11,4 @@ Konzipiere und produziere eine Anwendung, mit der Nutzer Raketenladungen zusamme
 - Der Flug der Raketen muss nicht unbedingt dargestellt werden.
 - Bei einem Feuerwerk ziehen die Partikel oft sichtbare Spuren, die langsam verblassen. Dieser Effekt kann leicht näherungsweise herbeigeführt werden, wenn man bei der Erstellung des nächsten Frames der Animation den alten Frame nicht opak sondern halbtransparent schwarz übermalt. Dadurch sind die vorangegangenen Frames weiterhin sichtbar und werden langsam zu schwarz überblendet.
 - Wenn es deinen Ideen besser entspricht, können es auch zwei Anwendungen werden, eine zum Kreieren der Sprengsätze und eine um damit interaktiv ein Feuerwerk an den Himmel zu zeichnen.
+- In der Datenbank sollen die verschiedenen Raketenkreationen gespeichert werden. Es ist nicht erforderlich, die Inszenierung eines Feuerwerkes zu speichern.
