@@ -11,7 +11,7 @@ Gehe bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
   * Erstelle Skizzen, gerne handgezeichnet, welche darstellen, was der Nutzer während des Interaktionsverlaufs sieht.
   * Beschreibe, wie und welche andere Information noch zum Nutzer gelangt, beispielsweise akustisch.
   * Erstelle Anwendungsfalldiagramme, für komplexere Interaktionsabläufe kannst Du auch domänenübergreifende Aktivitätsdiagramme zeichnen, mit dem Nutzer und dem/der System/e als "Schwimmbahnen"
-  * Überlege auch, wie gegebenenfalls Objekte untereinander interagieren, und unter welchen Bedingungen bestimmte
+  * Überlege auch, wie gegebenenfalls Objekte miteinander interagieren, und unter welchen Bedingungen bestimmte
 Interaktionen nicht möglich sind.
 
 ## Technische Analyse
