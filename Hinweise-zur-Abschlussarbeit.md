@@ -2,7 +2,7 @@ Gehe bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
 # Hilfe
   * Nutze weiter Github um mit deinen Betreuern zu kommunizieren. Wir stehen bereit und freuen uns, helfen zu können. Dies gilt für die Konzeption ebenso wie für die Produktion.
   * Stelle dabei sicher, dass Du die aktuellen Daten leicht zugänglich gemacht hast. Versieh die Anfrage gleich mit allen erforderlichen Links, so dass wir nicht suchen und raten müssen.
-  * Wenn wir Pull-Requests erstellen, 'merge' diese nicht gleich in dein Repository, sondern schauen dir die Änderungen an. Möglicherweise hinterlassen wir nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, werden wir das explizit mitteilen.
+  * Wenn wir Pull-Requests erstellen, 'merge' diese nicht gleich in dein Repository, sondern schaue dir die Änderungen an. Möglicherweise hinterlassen wir nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, werden wir das explizit mitteilen.
 
 # Konzeption
 ## Funktionale Analyse
