@@ -2,7 +2,7 @@
 
 # Feuerwerk!  
 
-Das Sylvesterfeuerwerk zum jüngsten Jahreswechsel war etwas dünn. Es ist aber vielleicht gar ganz gut, nicht Millionen von Euro in Luftverschmutzung zu investieren. Wir von der Fakultät Digitale Medien können natürlich sowieso ganz anders. Wir können virtuelle Feuerwerke zünden, bei denen die Leute sogar selbst kreativ werden können.
+Das Sylvesterfeuerwerk zum jüngsten Jahreswechsel war etwas dünn. Es ist aber vielleicht ganz gut, nicht Millionen von Euro in Luftverschmutzung zu investieren. Wir von der Fakultät Digitale Medien können natürlich sowieso ganz anders. Wir können virtuelle Feuerwerke zünden, bei denen die Leute sogar selbst kreativ werden können.
 
 Konzipiere und produziere eine Anwendung, mit der Nutzer Raketenladungen zusammenstellen und per Mausklick/Touch zur Explosion bringen können. So können sie unterschiedliche Raketen kreieren, verändern und testen, bis ihnen das Ergebnis gefällt. Diese Kreationen können Sie dann auf einen Server speichern und zu späterer Zeit wieder abrufen um daran weiter zu arbeiten, und um schließlich interaktiv mit ihren selbstgebauten Raketen per Mausklick/Touch ein Feuerwerk interaktiv und live zu inszenieren. Dabei können sie während des Feuerwerks selbstverständlich zwischen Raketentypen wechseln und wenn sie flott klicken, sind mehrere Explosionen zur einer Zeit auf dem Screen zu sehen. 
 
