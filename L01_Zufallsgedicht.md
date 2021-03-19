@@ -33,9 +33,25 @@ und weise sie entsprechend sinnvoll benamten Variablen zu.
 1. Lasse die Funktion eine literale Zeichenkette zurückliefern, z.B. "Alohomora"
 1. Lasse innerhalb der Schleife deine Funktion aufrufen und weise den zurückerhaltenen Wert eine Variable von passendem Typ zu
 1. Lasse den Wert auf der Konsole ausgeben
-1. 
+1. Mit den hier beispielhaft eingesetzten Werten sollte die Ausgabe etwa so aussehen:
 
-
+```
+(6) ["Harry", "Hermine", "Ron", "Hagrid", "Snape", "Dumbledore"] 
+(6) ["braut", "liebt", "studiert", "hasst", "zaubert", "zerstört"] 
+(6) ["Zaubertränke", "den Grimm", "Lupin", "Hogwards", "die Karte des Rumtreibers", "Dementoren"]
+6
+Alohomora
+5
+Alohomora
+4
+Alohomora
+3
+Alohomora
+2
+Alohomora
+1
+Alohomora 
+```
 
 
 
