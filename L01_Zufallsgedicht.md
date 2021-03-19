@@ -57,7 +57,7 @@ Alohomora
 Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts sinnvolles. Die Arrays mit den vorgegebenen Worten werden noch gar nicht verwendet und deine Funktion `getVerse`, die einzelne Verse ausspucken soll, liefert immer den gleichen Wert. Das soll sich jetzt ändern. Ab hier musst Du allerdings auch ein wenig selbst recherchieren und mit überlegen, die Schritte sind nicht mehr in allen Details ausgeführt.
 - Füttere die Funktion nun mit deinen Arrays, nicht mit den leeren
 - Setze Kommentarmarker `//` vor alle Konsolenausgaben, damit die Konsole wieder überschaubar wird (Shortcut Strg + #)
-- Erweitere den Funktionskörper, darin...
+- Erweitere den Funktionskörper. Darin...
   - Lege eine Variable vom Typ `string`, die einen Vers aufnehmen soll
   - Lasse mit der Anweisung `Math.random()` eine Zufallszahl erzeugen und multipliziere sie mit der Länge eines der übergebenen Arrays
   - Schneide mit der Anweisung `Math.floor(...)` die Nachkommastellen dieser Zufallszahl ab
@@ -67,4 +67,5 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
   - Addiere noch ein Leerzeichen dazu
   - Wiederhole die Zufallszahlerzeugung und die Schritte danach auch für die Verben und Objekte
   - Lasse deine Vers-Variable von der Funktion zurück geben, nicht mehr einen literalen Wert
-  - Aktiviere wieder die Ausgabe des Funktionsergebnisses in der Schleife und deaktiviere die Ausgabe der Zufallszahl in der Funktion
+  - Deaktiviere die Ausgabe der Zufallszahl in der Funktion
+- Aktiviere wieder die Ausgabe des Funktionsergebnisses in der Schleife
