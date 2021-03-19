@@ -58,7 +58,7 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
 - Füttere die Funktion nun mit deinen Arrays, nicht mit den leeren
 - Setze Kommentarmarker `//` vor alle Konsolenausgaben, damit die Konsole wieder überschaubar wird (Shortcut Strg + #)
 - Erweitere den Funktionskörper. Darin...
-  - Lege eine Variable vom Typ `string`, die einen Vers aufnehmen soll
+  - Lege eine Variable vom Typ `string`, die einen Vers aufnehmen soll und initialisiere sie mit einem leeren String `""`
   - Lasse mit der Anweisung `Math.random()` eine Zufallszahl erzeugen und multipliziere sie mit der Länge eines der übergebenen Arrays
   - Schneide mit der Anweisung `Math.floor(...)` die Nachkommastellen dieser Zufallszahl ab
   - Weise das Ergebnis einer Variablen vom Typ `number` zu
