@@ -2,7 +2,7 @@
 Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen in der Browserkonsole ausgibt. Die einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und Objekt gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht.
 
 # Vorgehensweise
-Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die vorgegebenen Schritte nicht einfach ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus zur Lösung der Aufgabe noch viele weitere gibt, vielleicht sogar bessere.
+Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die vorgegebenen Schritte nicht einfach ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus, der zur Übung erdacht wurde, zur Lösung der Aufgabe noch viele weitere gibt, auch bessere.
 
 ## Grundstruktur anlegen
 1. Öffne dein EIA2-Ordner in VSCode und führe zuerst eine Pull-Aktion oder Sync-Aktion durch, um den letzten Stand deines Repositories auf deinen lokalen Rechner zu holen. Das solltest Du immer machen, wenn Du dich an die Arbeit machst, vielleicht hattest Du zwischenzeitlich eine Änderung mit Hilfe des Web-Interfaces von Github durchgeführt, die noch nicht bei dir lokal angekommen ist. Wenn Du später in einem Team arbeitest, werden andere das Remote-Repository verändert haben.
@@ -31,7 +31,7 @@ und weise sie entsprechend sinnvoll benamten Variablen zu.
 1. Lasse darin den Wert der Laufvariablen auf der Konsole ausgeben und prüfe
 1. Erstelle, außerhalb der Schleife, eine Funktion namens `getVerse`, in deren Signatur festgelegt ist, dass sie drei Werte vom Typ string[] entgegen nimmt und einen Wert vom Typ string zurückliefert. Wähle die Namen der drei formalen Parameter analog zu deinen Array-Variablen, aber entsprechend des Styleguides mit Unterstrich als Präfix
 1. Lasse die Funktion eine literale Zeichenkette zurückliefern, z.B. "Alohomora"
-1. Lasse innerhalb der Schleife deine Funktion mit den drei Werten `null` aufrufen und weise den zurückerhaltenen Wert eine Variable von passendem Typ zu
+1. Lasse innerhalb der Schleife deine Funktion mit drei leeren Arrays `[]` aufrufen und weise den zurückerhaltenen Wert eine Variable von passendem Typ zu
 1. Lasse den Wert auf der Konsole ausgeben
 1. Mit den hier beispielhaft eingesetzten Werten sollte die Ausgabe etwa so aussehen:
 
@@ -54,7 +54,13 @@ Alohomora
 ```
 
 ## Funktion implementieren
-
+Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts sinnvolles. Die Arrays mit den vorgegebenen Worten werden noch nicht verwendet und deine Funktion `getVerse`, die einzelne Verse ausspucken soll, liefert immer den gleichen Wert. Das soll sich jetzt ändern.
+- Füttere die Funktion nun mit deinen Arrays, nicht mit den leeren
+- Erweitere nun den Funktionskörper
+  - Lege eine Variable vom Typ `number` an
+  - Lasse mit der Anweisung `Math.random()` eine Zufallszahl erzeugen und multipliziere sie mit der Länge eines der übergebenen Arrays
+  - die eine zufällige Zahl aufnehmen kann
+  - Schneide mit der Anweisung `Math.floor(...)` die Nachkommastellen dieser Zufallszahl ab
 
 
 
