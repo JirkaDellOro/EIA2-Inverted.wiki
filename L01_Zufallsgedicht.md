@@ -4,13 +4,24 @@ Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenig
 # Vorgehensweise
 Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen sind der Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die vorgegebenen Schritte nicht einfach ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst.
 
-## Dateistruktur anlegen
+## Grundstruktur anlegen
 1. Öffne dein EIA2-Ordner in VSCode und führe zuerst eine Pull-Aktion oder Sync-Aktion durch, um den letzten Stand deines Repositories auf deinen lokalen Rechner zu holen. Das solltest Du immer machen, wenn Du dich an die Arbeit machst, vielleicht hattest Du zwischenzeitlich eine Änderung mit Hilfe des Web-Interfaces von Github durchgeführt, die noch nicht bei dir lokal angekommen ist. Wenn Du später in einem Team arbeitest, werden andere das Remote-Repository verändert haben.
 1. Lege in deinem EIA2-Repository einen Ordner für diese Aufgabe an und vergib einen sinnvollen Namen, z.B. A01_Zufallsgedicht
 1. Erstelle eine HTML-Datei, ebenfalls mit sinnvollem Namen. Nutze Pascal-Case (siehe Booklet) und natürlich die Endung ".html"
 1. Fülle sie mit Inhalt, indem Du einfach ein Ausrufezeichen tippst und Enter drückst. VSCode sollte das als Anweisung erkennen, dir ein Muster zu bauen
 1. Ändere den Text im `<title>`, damit der Browsertab später einen sinnvollen Inhalt anzeigt.
-1. 
+1. Füge einen kleinen Text auf der Seite ein, der den Betrachter darauf hinweist die Browserkonsole zu öffnen und wie das zu tun ist (z.B. per F12)
+1. Lege eine TypeScript-Datei mit sinnvollem Namen und natürlich der Dateiendung ".ts" an.
+1. Schreibe zum Testen eine Anweisung für die Ausgabe eines beliebigen Textes (z.B. "Hello") in die TypeScript-Datei
+1. Starte den Compiler, am besten im Watch-Mode
+1. Prüfe, ob neben deiner TypeScript-Datei nun auch eine JavaScript-Datei (.js) und ein Map-File (.js.map) entstanden ist
+1. Verlinke die JavaScript-Datei im `<head>` deiner HTML-Datei
+1. Starte die HTML-Datei im Browser und prüfe, ob der Hinweistext auf der Seite und die Ausgabe in der Konsole erscheinen
+1. Passt alles, ist die Grundstruktur angelegt und funktioniert.
+
+## Algorithmus implementieren
+
+
 
 
 
