@@ -69,3 +69,14 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
   - Lasse deine Vers-Variable von der Funktion zurück geben, nicht mehr einen literalen Wert
   - Deaktiviere die Ausgabe der Zufallszahl in der Funktion
 - Aktiviere wieder die Ausgabe des Funktionsergebnisses in der Schleife
+
+## Ergebnis überprüfen
+Wenn alles optimal verlaufen ist, erhältst Du nun Ausgaben analog zu dieser, aber immer unterschiedliche
+```plaintext
+Snape liebt Lupin
+Harry zaubert Dementoren
+Dumbledore zerstört Zaubertränke
+Hagrid braut Hogwards
+Ron hasst die Karte des Rumtreibers
+Hermine studiert den Grimm
+```
