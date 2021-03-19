@@ -21,10 +21,15 @@ Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code z
 
 ## Algorithmus implementieren
 1. Lösche die Ausgabeanweisung und lege stattdessen einen `namespace` mit sinnvollem Namen (siehe Coding-Style) an
-1. Lege drei Arrays mit literalen Zeichenketten an für 
- - Subjekte (z.B. Harry, Hermine, Ron, Hagrid, Snape, Dumbledore)
- - Prädikate (z.B. braut, liebt, studiert, hasst, zaubert, zerstört)
- - Objekte (z.B. Zaubertränke, den Grimm, Lupin, Hogwards, die Karte des Rumtreibers, Dementoren)
+1. Lege drei Arrays gleicher Länge mit literalen Zeichenketten an für 
+   - Subjekte (z.B. Harry, Hermine, Ron, Hagrid, Snape, Dumbledore)
+   - Prädikate (z.B. braut, liebt, studiert, hasst, zaubert, zerstört)
+   - Objekte (z.B. Zaubertränke, den Grimm, Lupin, Hogwards, die Karte des Rumtreibers, Dementoren)   
+und weise sie entsprechend sinnvoll benamten Variablen zu.
+1. Lasse dir die Arrays in der Browserkonsole zur Prüfung ausgeben
+1. Erstelle eine Schleife, welche eine Laufvariable von 0 bis zur Länge der Arrays hochzählt
+1. Lasse darin den Wert der Laufvariablen auf der Konsole ausgeben und prüfe
+1. 
 
 
 
