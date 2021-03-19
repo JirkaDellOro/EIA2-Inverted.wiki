@@ -59,7 +59,7 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
 - Setze Kommentarmarker `//` vor alle Konsolenausgaben, damit die Konsole wieder überschaubar wird (Shortcut Strg + #)
 - Erweitere den Funktionskörper. Darin...
   - Lege eine Variable vom Typ `string`, die einen Vers aufnehmen soll und initialisiere sie mit einem leeren String `""`
-  - Lasse mit der Anweisung `Math.random()` eine Zufallszahl erzeugen und multipliziere sie mit der Länge eines der übergebenen Arrays
+  - Lasse mit der Anweisung `Math.random()` eine Zufallszahl erzeugen und multipliziere sie mit der Länge des übergebenen Subject-Arrays
   - Schneide mit der Anweisung `Math.floor(...)` die Nachkommastellen dieser Zufallszahl ab
   - Weise das Ergebnis einer Variablen vom Typ `number` zu
   - Lasse dir das Ergebnis auf der Konsole ausgeben. Du solltest eine Folge von zufälligen Zahlen im Bereich von 0 bis zur Anzahl der Worte in einem Array weniger 1 sehen.
