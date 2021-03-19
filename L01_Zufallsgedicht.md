@@ -71,7 +71,7 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
 - Aktiviere wieder die Ausgabe des Funktionsergebnisses in der Schleife
 
 ## Ergebnis überprüfen
-Wenn alles optimal verlaufen ist, erhältst Du nun Ausgaben analog zu dieser, aber immer unterschiedliche
+Im unwahrscheinlichen Fall, dass alles optimal verlaufen ist, erhältst Du nun Ausgaben analog zu dieser, aber immer unterschiedliche
 ```plaintext
 Snape liebt Lupin
 Harry zaubert Dementoren
@@ -80,3 +80,4 @@ Hagrid braut Hogwards
 Ron hasst die Karte des Rumtreibers
 Hermine studiert den Grimm
 ```
+Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig uns deinen Code und lass' uns gemeinsam tüfteln!
