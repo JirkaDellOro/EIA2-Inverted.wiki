@@ -54,7 +54,7 @@ Alohomora
 ```
 
 ## Funktion implementieren
-Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts sinnvolles. Die Arrays mit den vorgegebenen Worten werden noch nicht verwendet und deine Funktion `getVerse`, die einzelne Verse ausspucken soll, liefert immer den gleichen Wert. Das soll sich jetzt ändern. Ab hier musst Du allerdings auch ein wenig selbst recherchieren und mit überlegen, die Schritte sind nicht mehr ganz ausdetailliert.
+Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts sinnvolles. Die Arrays mit den vorgegebenen Worten werden noch gar nicht verwendet und deine Funktion `getVerse`, die einzelne Verse ausspucken soll, liefert immer den gleichen Wert. Das soll sich jetzt ändern. Ab hier musst Du allerdings auch ein wenig selbst recherchieren und mit überlegen, die Schritte sind nicht mehr in allen Details ausgeführt.
 - Füttere die Funktion nun mit deinen Arrays, nicht mit den leeren
 - Setze Kommentarmarker `//` vor alle Konsolenausgaben, damit die Konsole wieder überschaubar wird (Shortcut Strg + #)
 - Erweitere den Funktionskörper, darin...
@@ -62,10 +62,9 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
   - Lasse mit der Anweisung `Math.random()` eine Zufallszahl erzeugen und multipliziere sie mit der Länge eines der übergebenen Arrays
   - Schneide mit der Anweisung `Math.floor(...)` die Nachkommastellen dieser Zufallszahl ab
   - Weise das Ergebnis einer Variablen vom Typ `number` zu
-  - Lasse dir das Ergebnis auf der Konsole ausgeben
-  - 
-
-
-
-
-Implementieren Sie eine Methode GetVerse(...) welche den nächsten Vers des Gedichts zusammen stellt. In der Main-Methode sollen die einzelnen Verse zunächst in einem neuen Array zwischengespeichert werden. Schließlich werden die Zeilen in der Konsole ausgegeben.
+  - Lasse dir das Ergebnis auf der Konsole ausgeben. Du solltest eine Folge von zufälligen Zahlen im Bereich von 0 bis zur Anzahl der Worte in einem Array weniger 1 sehen.
+  - Schneide mit `splice(...)` ein Wort aus dem übergebenen Array von Subjekten an der Stelle der Zufallszahl heraus und addiere es zur deiner Vers-Variablen
+  - Addiere noch ein Leerzeichen dazu
+  - Wiederhole die Zufallszahlerzeugung und die Schritte danach auch für die Verben und Objekte
+  - Lasse deine Vers-Variable von der Funktion zurück geben, nicht mehr einen literalen Wert
+  - Aktiviere wieder die Ausgabe des Funktionsergebnisses in der Schleife und deaktiviere die Ausgabe der Zufallszahl in der Funktion
