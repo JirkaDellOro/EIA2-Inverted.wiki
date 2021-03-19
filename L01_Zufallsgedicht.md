@@ -2,7 +2,7 @@
 Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen in der Browserkonsole ausgibt. Die einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und Objekt gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht.
 
 # Vorgehensweise
-Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen sind der Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die vorgegebenen Schritte nicht einfach ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst.
+Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die vorgegebenen Schritte nicht einfach ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus zur Lösung der Aufgabe noch viele weitere gibt, vielleicht sogar bessere.
 
 ## Grundstruktur anlegen
 1. Öffne dein EIA2-Ordner in VSCode und führe zuerst eine Pull-Aktion oder Sync-Aktion durch, um den letzten Stand deines Repositories auf deinen lokalen Rechner zu holen. Das solltest Du immer machen, wenn Du dich an die Arbeit machst, vielleicht hattest Du zwischenzeitlich eine Änderung mit Hilfe des Web-Interfaces von Github durchgeführt, die noch nicht bei dir lokal angekommen ist. Wenn Du später in einem Team arbeitest, werden andere das Remote-Repository verändert haben.
@@ -17,10 +17,14 @@ Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code z
 1. Prüfe, ob neben deiner TypeScript-Datei nun auch eine JavaScript-Datei (.js) und ein Map-File (.js.map) entstanden ist
 1. Verlinke die JavaScript-Datei im `<head>` deiner HTML-Datei
 1. Starte die HTML-Datei im Browser und prüfe, ob der Hinweistext auf der Seite und die Ausgabe in der Konsole erscheinen
-1. Passt alles, ist die Grundstruktur angelegt und funktioniert.
+1. Passt alles, ist die Grundstruktur angelegt und funktioniert und Du musst nur noch an der TypeScript-Datei arbeiten.
 
 ## Algorithmus implementieren
-
+1. Lösche die Ausgabeanweisung und lege stattdessen einen `namespace` mit sinnvollem Namen (siehe Coding-Style) an
+1. Lege drei Arrays mit literalen Zeichenketten an für 
+ - Subjekte (z.B. Harry, Hermine, Ron, Hagrid, Snape, Dumbledore)
+ - Prädikate (z.B. braut, liebt, studiert, hasst, zaubert, zerstört)
+ - Objekte (z.B. Zaubertränke, den Grimm, Lupin, Hogwards, die Karte des Rumtreibers, Dementoren)
 
 
 
