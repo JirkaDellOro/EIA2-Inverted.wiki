@@ -63,7 +63,7 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
   - Schneide mit der Anweisung `Math.floor(...)` die Nachkommastellen dieser Zufallszahl ab
   - Weise das Ergebnis einer Variablen vom Typ `number` zu
   - Lasse dir das Ergebnis auf der Konsole ausgeben. Du solltest eine Folge von zufälligen Zahlen im Bereich von 0 bis zur Anzahl der Worte in einem Array weniger 1 sehen.
-  - Schneide mit `splice(...)` ein Wort aus dem übergebenen Array von Subjekten an der Stelle der Zufallszahl heraus und addiere es zur deiner Vers-Variablen. Achte darauf, das `splice` dir immer ein Array mit den ausgeschnittenen Elementen liefert, Du musst also das 0te nehmen.
+  - Schneide mit `splice(...)` ein Wort aus dem übergebenen Array von Subjekten an der Stelle der Zufallszahl heraus und addiere es zur deiner Vers-Variablen. Achte darauf, das `splice` dir immer ein Array mit den ausgeschnittenen Elementen liefert, Du musst also das 0-te nehmen.
   - Addiere noch ein Leerzeichen dazu
   - Wiederhole die Zufallszahlerzeugung und die Schritte danach auch für die Verben und Objekte
   - Lasse deine Vers-Variable von der Funktion zurück geben, nicht mehr einen literalen Wert
