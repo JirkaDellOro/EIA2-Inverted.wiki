@@ -31,7 +31,7 @@ und weise sie entsprechend sinnvoll benamten Variablen zu.
 1. Lasse darin den Wert der Laufvariablen auf der Konsole ausgeben und prüfe
 1. Erstelle, außerhalb der Schleife, eine Funktion namens `getVerse`, in deren Signatur festgelegt ist, dass sie drei Werte vom Typ string[] entgegen nimmt und einen Wert vom Typ string zurückliefert. Wähle die Namen der drei formalen Parameter analog zu deinen Array-Variablen, aber entsprechend des Styleguides mit Unterstrich als Präfix
 1. Lasse die Funktion eine literale Zeichenkette zurückliefern, z.B. "Alohomora"
-1. Lasse innerhalb der Schleife deine Funktion aufrufen und weise den zurückerhaltenen Wert eine Variable von passendem Typ zu
+1. Lasse innerhalb der Schleife deine Funktion mit den drei Werten `null` aufrufen und weise den zurückerhaltenen Wert eine Variable von passendem Typ zu
 1. Lasse den Wert auf der Konsole ausgeben
 1. Mit den hier beispielhaft eingesetzten Werten sollte die Ausgabe etwa so aussehen:
 
@@ -53,6 +53,7 @@ Alohomora
 Alohomora 
 ```
 
+## Funktion implementieren
 
 
 
