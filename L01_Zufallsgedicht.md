@@ -2,7 +2,7 @@
 Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen in der Browserkonsole ausgibt. Die einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und Objekt gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht.
 
 # Vorgehensweise
-Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Deswegen ist die Seite auch so lang, denn sie stellt eine Lösung dar. Die Aufgabe ist tatsächlich nur der kleine Absatz oben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die unten vorgegebenen Schritte nicht einfach ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus, der zur Übung erdacht wurde, zur Lösung der Aufgabe noch viele weitere gibt, auch bessere.
+Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Das ist der Grund für die große Länge dieser Seite, es wird eine Lösung und Anleitung präsentiert. Die Aufgabe dagegen ist nur der kleine Absatz oben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die unten vorgegebenen Schritte nicht unreflektiert ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus, der zur Übung erdacht wurde, zur Lösung der Aufgabe noch viele weitere gibt, auch bessere.
 
 ## Grundstruktur anlegen
 1. Öffne dein EIA2-Ordner in VSCode und führe zuerst eine Pull-Aktion oder Sync-Aktion durch, um den letzten Stand deines Repositories auf deinen lokalen Rechner zu holen. Das solltest Du immer machen, wenn Du dich an die Arbeit machst, vielleicht hattest Du zwischenzeitlich eine Änderung mit Hilfe des Web-Interfaces von Github durchgeführt, die noch nicht bei dir lokal angekommen ist. Wenn Du später in einem Team arbeitest, werden andere das Remote-Repository verändert haben.
@@ -81,3 +81,11 @@ Ron hasst die Karte des Rumtreibers
 Hermine studiert den Grimm
 ```
 Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig uns deinen Code und lass' uns gemeinsam tüfteln!
+
+## Mitnehmen
+Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösungsweges sollte dir klar sein
+- wie Du in Zukunft weitere Unterprojekte zu den folgenden Aufgaben in deinem Repository aufsetzt
+- wie Du Variablen unterschiedlichen Typs deklarierst und definierst
+- was eine Schleife macht und wie Du sie implementieren kannst
+- wie Du eine Funktion mit formalen Parametern und Rückgabewert definierst
+- was bei der Übergabe von Werten komplexen Typs an eine Funktion passiert (Value vs. Reference)
