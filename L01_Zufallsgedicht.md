@@ -80,7 +80,7 @@ Hagrid braut Hogwards
 Ron hasst die Karte des Rumtreibers
 Hermine studiert den Grimm
 ```
-Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig uns deinen Code und lass' uns gemeinsam tüfteln!
+Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig deinen Betreuern deinen Code und lass' uns gemeinsam tüfteln!
 
 ## Mitnehmen
 Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösungsweges sollte dir klar sein
@@ -89,3 +89,7 @@ Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösun
 - was eine Schleife macht und wie Du sie implementieren kannst
 - wie Du eine Funktion mit formalen Parametern und Rückgabewert definierst
 - was bei der Übergabe von Werten komplexen Typs an eine Funktion passiert (Value vs. Reference)
+- wie Du Zufallszahlen erzeugen und nutzen kannst
+- wie Du Element aus einem Array an einer beliebigen Stelle herausschneidest
+
+Sollte davon etwas noch unklar sein: bitte hake unbedingt bei deinen Betreuern nach!
