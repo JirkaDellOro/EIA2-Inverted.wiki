@@ -80,7 +80,7 @@ Hagrid braut Hogwarts
 Ron hasst die Karte des Rumtreibers
 Hermine studiert den Grimm
 ```
-Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig deinen Betreuern deinen Code und lass' uns gemeinsam tüfteln!
+Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig deinen Betreuern deinen Code und lass' uns gemeinsam tüfteln! In jedem Fall also: Synchronisiere dein lokales Repository mit Github, prüfe die Veröffentlichung auf Github-Pages und poste den Link in deinen Steckbrief. Achte auf das target-Attribut des Links, damit sich dein Programm in einem eigenen Tab öffnet.
 
 ## Mitnehmen
 Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösungsweges sollte dir klar sein
