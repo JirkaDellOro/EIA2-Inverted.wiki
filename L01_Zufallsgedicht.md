@@ -28,7 +28,7 @@ Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code z
 und weise sie entsprechend sinnvoll benamten Variablen zu.
 1. Lasse dir die Arrays in der Browserkonsole zur Prüfung ausgeben
 1. Erstelle eine for-Schleife, welche eine Laufvariable rückwärts zählen lässt, ausgehend von der Länge der Arrays. Beim letzten Schleifendurchlauf soll diese Variable den Wert 1 aufweisen.
-1. Lasse darin den Wert der Laufvariablen auf der Konsole ausgeben und prüfe
+1. Lasse darin den Wert der Laufvariablen auf der Konsole ausgeben und prüfe, ob die Ausgabe deinen Erwartungen entspricht und korrigiere, falls erforderlich
 1. Erstelle, außerhalb der Schleife, eine Funktion namens `getVerse`, in deren Signatur festgelegt ist, dass sie drei Werte vom Typ string[] entgegen nimmt und einen Wert vom Typ string zurückliefert. Wähle die Namen der drei formalen Parameter analog zu deinen Array-Variablen, aber entsprechend des Styleguides mit Unterstrich als Präfix
 1. Lasse die Funktion eine literale Zeichenkette zurückliefern, z.B. "Alohomora"
 1. Lasse innerhalb der Schleife deine Funktion mit drei leeren Arrays `[]` aufrufen und weise den zurückerhaltenen Wert eine Variable von passendem Typ zu
