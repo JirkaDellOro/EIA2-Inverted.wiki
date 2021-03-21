@@ -24,7 +24,7 @@ Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code z
 1. Lege drei Arrays gleicher Länge mit literalen Zeichenketten an für 
    - Subjekte (z.B. Harry, Hermine, Ron, Hagrid, Snape, Dumbledore)
    - Prädikate (z.B. braut, liebt, studiert, hasst, zaubert, zerstört)
-   - Objekte (z.B. Zaubertränke, den Grimm, Lupin, Hogwards, die Karte des Rumtreibers, Dementoren)   
+   - Objekte (z.B. Zaubertränke, den Grimm, Lupin, Hogwarts, die Karte des Rumtreibers, Dementoren)   
 und weise sie entsprechend sinnvoll benamten Variablen zu.
 1. Lasse dir die Arrays in der Browserkonsole zur Prüfung ausgeben
 1. Erstelle eine for-Schleife, welche eine Laufvariable rückwärts zählen lässt, ausgehend von der Länge der Arrays. Beim letzten Schleifendurchlauf soll diese Variable den Wert 1 aufweisen.
@@ -38,7 +38,7 @@ und weise sie entsprechend sinnvoll benamten Variablen zu.
 ```
 (6) ["Harry", "Hermine", "Ron", "Hagrid", "Snape", "Dumbledore"] 
 (6) ["braut", "liebt", "studiert", "hasst", "zaubert", "zerstört"] 
-(6) ["Zaubertränke", "den Grimm", "Lupin", "Hogwards", "die Karte des Rumtreibers", "Dementoren"]
+(6) ["Zaubertränke", "den Grimm", "Lupin", "Hogwarts", "die Karte des Rumtreibers", "Dementoren"]
 6
 Alohomora
 5
@@ -76,7 +76,7 @@ Im unwahrscheinlichen Fall, dass alles optimal verlaufen ist, erhältst Du nun A
 Snape liebt Lupin
 Harry zaubert Dementoren
 Dumbledore zerstört Zaubertränke
-Hagrid braut Hogwards
+Hagrid braut Hogwarts
 Ron hasst die Karte des Rumtreibers
 Hermine studiert den Grimm
 ```
