@@ -12,4 +12,4 @@ Implementiere ein kleines Programm nach vorliegendem Konzept. Mit dem Programm s
 ***
 
 ## Bonusaufgabe
-Platziere in einem der beiden Div-Elemente einen Button. Bei Klick auf den Button soll ein Custom-Event erzeugt werden, das die DOM-Laufzeithierarchie aufsteigt, vom `document` abgefangen und auf der Konsole ausgegeben wird.
+Platziere in einem der beiden Div-Elemente einen Button. Bei Klick auf den Button soll ein Custom-Event erzeugt werden, das den DOM-Graphen aufsteigt, vom `document` abgefangen und auf der Konsole ausgegeben wird.
