@@ -6,7 +6,7 @@ Die Anzahl der Kartenpaare (5 - 25) vom Spieler zu Spielbeginn angegeben. Die Ka
 # Vorgehensweise
 Halte dich strikt an die in der Lektion geübte Reihenfolge und Syntax der Konzeption. Halte zudem den geplanten Aufbau der CSS-Formatvorlage fest. Achte sehr darauf, dass Du nicht lediglich die Aufgabenstellung in anderer Form wiederholst, sondern dass Du eine klare und mit der bislang in dieser Modulreihe geübten Technik durchführbare Lösung konzipierst. Eine andere mit der Technik vertraute Person muss anhand deiner Konzeption das Programm kodieren können, ohne über viel mehr als die reine Umsetzung in Code nachzudenken. 
 
-# Implementation
+# Prüfung
 Um dein Konzept zu überprüfen, tausche es mit dem einer anderen Person im Kurs. Jeder versucht sich an der Implementierung des fremden Konzeptes. Diskutiert die Klarheit und Sinnhaftigkeit eurer Entwürfe und korrigiert die Konzepte entsprechend.
 
 # Recherche
