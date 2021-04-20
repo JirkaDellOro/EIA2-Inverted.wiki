@@ -3,6 +3,7 @@
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01_Boxes](L01_Boxes)  
 [L02_EventInspector](L02_EventInspector)  
+[L02_Memory](L02_Memory)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
