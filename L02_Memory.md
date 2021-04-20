@@ -13,5 +13,7 @@ Um dein Konzept zu überprüfen, tausche es mit dem einer anderen Person im Kurs
 Gebt beide Konzepte ab, das ursprüngliche und das korrigierte, bitte in einem PDF zusammengefasst. Vermerkt in dem Dokument auch, mit wem ihr getauscht hattet und welche Probleme bei der Prüfung vordringlich deutlich wurden.
 
 # Recherche
+- prompt(...)
+- TouchEvent und PointerEvent
 - "Accept Time Event" im Booklet unter 1.2.5
 - Date-Objekt von Javascript und/oder Performance
