@@ -10,7 +10,7 @@ Halte dich strikt an die in der Lektion geübte Reihenfolge und Syntax der Konze
 Um dein Konzept zu überprüfen, tausche es mit dem einer anderen Person im Kurs. Jeder versucht sich an der Implementierung des fremden Konzeptes. Diskutiert die Klarheit und Sinnhaftigkeit eurer Entwürfe und korrigiert die Konzepte entsprechend. 
 
 # Abgabe
-Gebt beide Konzepte ab, das ursprüngliche und das korrigierte, bitte in einem PDF zusammengefasst. Vermerkt, mit wem ihr getauscht hattet und welche Probleme bei der Prüfung vordringlich deutlich wurden.
+Gebt beide Konzepte ab, das ursprüngliche und das korrigierte, bitte in einem PDF zusammengefasst. Vermerkt in dem Dokument auch, mit wem ihr getauscht hattet und welche Probleme bei der Prüfung vordringlich deutlich wurden.
 
 # Recherche
 - "Accept Time Event" im Booklet unter 1.2.5
