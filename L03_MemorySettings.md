@@ -11,10 +11,10 @@ Diese Einstellungen und die zugehörigen Formularelemente sind:
 Zur Auswertung soll ein FormData-Objekt genutzt werden.
 
 # Vorgehensweise
-Erweitere dein Use-Case-Diagramm um die Einstellmöglichkeit und zeichne eine UI-Scribble für die Startseite. Zeichne ein eigenes, wahrscheinlich recht kleines Aktivitätsprogramm für die Startseite und erweitere bzw. ändere deine bestehenden Diagramme um die neuen Funktionalitäten abbilden zu können.
+Erweitere dein Use-Case-Diagram um die Einstellmöglichkeit und zeichne eine UI-Scribble für die Startseite. Zeichne ein eigenes, wahrscheinlich recht kleines, Aktivitätsprogramm für die Startseite und erweitere bzw. ändere deine bestehenden Diagramme, um die neuen Funktionalitäten abbilden zu können.
 
 # Implementation
-Implementiere nun dein Memoryspiel vollständig mitsamt der Startseite unter Beachtung der Coding-Guidelines.
+Implementiere nun die Applikation vollständig mitsamt der Startseite unter Beachtung der Coding-Guidelines.
 
 # Abgabe
 Gib deine überarbeitete Konzeption zusammengefasst in ein PDF ab und platziere einen Link darauf in deinem Steckbrief. Ergänze um Links zur lauffähigen Applikation auf Github-Pages und zum Source-Code auf Github. Die Betreuer dürfen nicht nach der Abgabe suchen müssen.
