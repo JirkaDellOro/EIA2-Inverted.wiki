@@ -8,7 +8,7 @@ Diese Einstellungen und die zugehörigen Formularelemente sind:
 - wenigstens drei Fonts für die Schrift zur Auswahl als Dropdown oder Radiobutton-Group
 - ein Button zum Start des Spiels
 
-Zur Auswertung soll ein FormData-Objekt genutzt werden.
+Zur Auswertung soll ein FormData-Objekt genutzt werden. Achte auf sinnvolle Limitierungen für die Eingaben.
 
 # Vorgehensweise
 Erweitere dein Use-Case-Diagram um die Einstellmöglichkeit und zeichne eine UI-Scribble für die Startseite. Zeichne ein eigenes, wahrscheinlich recht kleines, Aktivitätsprogramm für die Startseite und erweitere bzw. ändere deine bestehenden Diagramme, um die neuen Funktionalitäten abbilden zu können.
