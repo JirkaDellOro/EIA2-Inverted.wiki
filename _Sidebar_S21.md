@@ -5,6 +5,7 @@
 [L02.1_EventInspector](L02_EventInspector)  
 [L02.2_Memory](L02_Memory)  
 [L03_MemorySettings](L03_MemorySettings)  
+[L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
@@ -13,7 +14,6 @@
 [L05_Hexenkessel: Client](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L05_Hexenkessel:Client)  
 [L06_Hexenkessel: Server](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L06_Hexenkessel:Server)  
 [L07_Hexenkessel: Database](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L07_Hexenkessel:Database)  
-[L08_Skipiste: Canvas](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L08_Skipiste:Canvas)  
 [L09_Skipiste: Classes](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L09_Skipiste:Classes)  
 [L10_Skipiste: Inheritance](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L10_Skipiste:Inheritance)  
 [L11_Skipiste: Advanced](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L11_Skipiste:Advanced)  
