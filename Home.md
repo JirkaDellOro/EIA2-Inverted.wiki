@@ -4,34 +4,33 @@ Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen.
 
 ## Regeln
 ### §I
-Die Bearbeitung der Aufgaben setzt intensive eigenständige Recherchen voraus. Die Arbeit mit den angegebenen Quellen ist zu üben und die darin enthaltenen Informationen sind tatsächlich intensiv zu studieren. Sie sind nicht nur wichtig für die Lösung der aktuellen Aufgabe. Experimentiere weiter damit, auch wenn die gestellte Aufgabe bereits gelöst ist. Stelle dir selbst weitere Aufgaben und Ziele!
+Die Bearbeitung der Aufgaben setzt intensive eigenständige Recherchen voraus, teilweise enthalten die Aufgaben Tipps zur Recherche. Experimentiere weiter mit den Inhalten, auch wenn die gestellte Aufgabe bereits gelöst ist. Stecke dir selbst weitere Ziele!
 ### §II
 Du darfst sämtliche Quellen nutzen, die dir zur Verfügung stehen, auch deine Kommilitonen und deren Arbeiten auf der Kursseite. Ein reger Wissensaustausch wird empfohlen, ebenso wie die Bildung von Lerngruppen. Achte aber sehr darauf, dass Du die Lösungen selbst entwickelst und nicht nur kopierst, sonst stellt sich kein Lerneffekt ein. Notiere bei allen Abgaben am Link im Steckbrief, mit wem Du zusammengearbeitet oder an wem Du dich orientiert hast. **Unsere Joker sollen an die richtige Adresse gehen, gib also bitte die Quelle an.**
 ### §III
-Beachten die Informationskaskade! Bei dringenden technischen Problemen und inhaltlichen Fragen klingest Du uns einfach in Discord an. Ist keiner da oder Du brauchst nicht sofort eine Antwort, eröffnest Du einen Issue im Repository der Veranstaltung.  Dieses wird auch von den Betreuern und dem Professor überwacht und beantwortet. Wende dich bei persönlichen Problemen, beispielsweise bei einem nicht selbst zu verantwortendem Verzug bei der Abgabe, direkt an deine Betreuer. Falls die Probleme auf dieser Ebene nicht gelöst werden können, wenden dich an den Professor.
+Bei dringenden technischen Problemen und inhaltlichen Fragen klingest Du uns einfach in Discord an. Ist keiner da oder Du brauchst nicht sofort eine Antwort, eröffnest Du einen Issue im Repository der Veranstaltung. Wende dich bei persönlichen Problemen, beispielsweise bei einem nicht selbst zu verantwortendem Verzug bei der Abgabe, direkt an deine Betreuer. Falls die Probleme auf dieser Ebene nicht gelöst werden können, wenden dich an den Professor.
 ### §IV
-Einem Konzept enthält immer eine oder mehrere Skizzen, eine Beschreibung der Lösung und eine Analyse, bei der bereits die wichtigsten Algorithmen aufgezeigt werden. Nutze hierzu intensiv Aktivitäts- und Klassendiagramme, Du lernst im Kurs wie das geht. Publiziere zumindest ein grobes Konzept am Abend vor dem Praktikum auf der Kursseite, dann können wir uns das im Praktikum anschauen und darüber sprechen. Es ist für die Betreuer nicht möglich zu unterstützen, wenn Sie nicht erkennen können, was Du vorhast. Halte dir Papier und Bleistift bereit, um auch während des Praktikums zu planen und zu skizzieren.
+Publiziere zumindest ein grobes Konzept am Abend vor dem Praktikum auf der Kursseite, dann können wir uns das im Praktikum anschauen und darüber sprechen. Es ist für die Betreuer nicht möglich zu unterstützen, wenn Sie nicht erkennen können, was Du vorhast. Halte dir Papier und Bleistift bereit, um auch während des Praktikums zu planen und zu skizzieren.
 ### §V
-**Beachten Sie bei der Programmierung unbedingt die Stilvorgaben (s. [MindMap](https://jirkadelloro.github.io/FreeMindViewer/?map=EIA2.mm&path=https://jirkadelloro.github.io/EIA2)), der Code soll dadurch weitestgehend selbsterklärend sein. Nutzen Sie Kommentare sparsam, da diese bei Änderungen zusätzlich gepflegt werden müssen. Beachten Sie die Fehlermeldungen und Warnungen des Compilers und des Linters. Eliminieren Sie diese vollständig, indem sie ihren Code entsprechend korrigieren. _Bevor sie Code in das Repository übernehmen, lassen Sie immer eine automatische Formatierung durchführen!_**
+Beachte die Stilvorgaben (siehe [Booklet](https://jirkadelloro.github.io/EIA2-Inverted/X01_Appendix#3-production), der Code soll dadurch weitestgehend selbsterklärend sein. Nutze Kommentare sparsam. Beachte die Fehlermeldungen und Warnungen des Compilers und des Linters. Eliminiere diese vollständig, indem Du deinen Code entsprechend korrigierst. Bevor Du Code in das Repository übernimmst (commit), lasse immer eine automatische Formatierung (Alt+Shift+F) durchführen!
 ### §VI
-**Warten Sie bei Unklarheiten und Problemen nicht lange, bevor Sie einen Issue posten. Kommunizieren Sie stattdessen intensiv mit Ihren Betreuern, das wird positiv als Mitarbeit wahrgenommen. Achten Sie dabei aber darauf, dass ihr Remote-Repository auf dem aktuellen Stand ist. Wenn Sie ihr Problem selbst lösen konnten, bevor Hilfe kam, verfassen Sie eine kurze Notiz mit einer Lösungsbeschreibung zum Issue. Schließen Sie bitte die Issues, die Sie eröffnet haben, wenn das Problem gelöst wurde.**
+Warte nicht lange, bevor Du uns anrufst oder einen Issue postest. Das wird positiv als Mitarbeit wahrgenommen und wir werden dafür bezahlt, dir zu helfen. Achte darauf, dass dein Remote-Repository auf dem aktuellen Stand ist. Wenn Du dein Problem selbst lösen konntest, bevor Hilfe kam, verfasse eine kurze Notiz mit einer Lösungsbeschreibung zum Issue. Schließe dann bitte die Issues, die Du eröffnet hattest, wenn das Problem gelöst wurde.
 ### §VII
-Platzieren Sie zu Beginn ihres Programmcodes, außer bei Aufgabe 0, immer folgende Kommentarzeilen, wobei Sie die Texte in Klammern durch ihre persönlichen bzw. aktuellen Daten ersetzen
+Achte darauf, dass Du deine Konzepte mit den Informationen zu dir als Autor versiehst und platziere auch zu Beginn deines Programmcodes immer folgende Kommentarzeilen, wobei Du die Texte in Klammern durch deine persönlichen bzw. aktuellen Daten ersetzt
 ```
 /*
 Aufgabe: <Nummer und Titel der Aufgabe>
-Name: <Ihr Name>
-Matrikel: <Ihre Matrikelnummer>
+Name: <Dein Name>
+Matrikel: <Deine Matrikelnummer>
 Datum: <Datum der letzten Bearbeitung>
-	
-Hiermit versichere ich, dass ich diesen Code selbst geschrieben habe. Er wurde nicht kopiert und auch nicht diktiert.
+Quellen: <Kommilitonen mit denen Du zusammengearbeitet hast oder von denen Du dich inspirieren ließest>
 */
 ```
 ### §VIII
-**Stellen Sie spätestens zu den Abgabeterminen die geforderten Daten bereit. Während der Programmierung der Lösung werden noch weitere konzeptionelle Iterationen durchlaufen, wodurch verschiedene Versionen des Konzeptes entstehen. Die finale Version ist zusammen mit der fertig programmierten Lösung abzugeben:**  
+Stelle spätestens zu den Abgabeterminen die geforderten Daten bereit, die finale Version des Konzepts als ein einziges PDF-Dokument.
 
-Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
-1. Konzept fehlt zum Praktikumstermin	→ 1 Stufe
+Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Deine Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
+1. Keine Abgabe	                        → 2 Stufen
 1. Lösung nicht rechtzeitig online 	→ 2 Stufen
 1. Lösung ist unzureichend 		→ 1 Stufe
 1. Lösung scheint ein Plagiat zu sein 	→ 1 Stufe  
