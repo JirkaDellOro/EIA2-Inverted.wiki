@@ -30,10 +30,10 @@ Quellen: <Kommilitonen mit denen Du zusammengearbeitet hast oder von denen Du di
 Stelle spätestens zu den Abgabeterminen die geforderten Daten bereit, die finale Version des Konzepts als ein einziges PDF-Dokument.
 
 Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Deine Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
-1. Keine Abgabe	                        → 2 Stufen
-1. Lösung nicht rechtzeitig online 	→ 2 Stufen
-1. Lösung ist unzureichend 		→ 1 Stufe
-1. Lösung scheint ein Plagiat zu sein 	→ 1 Stufe  
+|---|---|
+|Keine Abgabe	|                        2 Stufen |
+|Lösung unzureichend	|                        1 Stufe |
+|Lösung nachgereicht oder korrigiert	|                        -1 Stufe |
 
 Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
 ### Achtung
