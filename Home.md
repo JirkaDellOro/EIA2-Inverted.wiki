@@ -6,7 +6,8 @@ Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen.
 ### §I
 Die Bearbeitung der Aufgaben setzt intensive eigenständige Recherchen voraus, teilweise enthalten die Aufgaben Tipps zur Recherche. Experimentiere weiter mit den Inhalten, auch wenn die gestellte Aufgabe bereits gelöst ist. Stecke dir selbst weitere Ziele!
 ### §II
-Du darfst sämtliche Quellen nutzen, die dir zur Verfügung stehen, auch deine Kommilitonen und deren Arbeiten auf der Kursseite. Ein reger Wissensaustausch wird empfohlen, ebenso wie die Bildung von Lerngruppen. Achte aber sehr darauf, dass Du die Lösungen selbst entwickelst und nicht nur kopierst, sonst stellt sich kein Lerneffekt ein. Notiere bei allen Abgaben am Link im Steckbrief, mit wem Du zusammengearbeitet oder an wem Du dich orientiert hast. **Unsere Joker sollen an die richtige Adresse gehen, gib also bitte die Quelle an.**
+Du darfst sämtliche Quellen nutzen, die dir zur Verfügung stehen, auch deine Kommilitonen und deren Arbeiten auf der Kursseite. Ein reger Wissensaustausch wird empfohlen, ebenso wie die Bildung von Lerngruppen. Achte aber sehr darauf, dass Du die Lösungen selbst entwickelst und nicht nur kopierst, sonst stellt sich kein Lerneffekt ein. Notiere bei allen Abgaben am Link im Steckbrief, mit wem Du zusammengearbeitet oder an wem Du dich orientiert hast.  
+**Unsere Joker sollen an die richtige Adresse gehen, gib also bitte die Quelle an.**
 ### §III
 Bei dringenden technischen Problemen und inhaltlichen Fragen klingest Du uns einfach in Discord an. Ist keiner da oder Du brauchst nicht sofort eine Antwort, eröffnest Du einen Issue im Repository der Veranstaltung. Wende dich bei persönlichen Problemen, beispielsweise bei einem nicht selbst zu verantwortendem Verzug bei der Abgabe, direkt an deine Betreuer. Falls die Probleme auf dieser Ebene nicht gelöst werden können, wenden dich an den Professor.
 ### §IV
@@ -29,11 +30,13 @@ Quellen: <Kommilitonen mit denen Du zusammengearbeitet hast oder von denen Du di
 ### §VIII
 Stelle spätestens zu den Abgabeterminen die geforderten Daten bereit, die finale Version des Konzepts als ein einziges PDF-Dokument.
 
-Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Deine Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
-|---|---|
-|Keine Abgabe	|                        2 Stufen |
-|Lösung unzureichend	|                        1 Stufe |
-|Lösung nachgereicht oder korrigiert	|                        -1 Stufe |
+Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Deine Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet  
+
+| Ereignis | Ampelstufe |
+| --- | --- :|
+|Keine Abgabe	|   +2 |
+|Lösung unzureichend	|  +1 |
+|zureichende Lösung nachgereicht oder unzureichende korrigiert	|                        -1 |
 
 Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
 ### Achtung
