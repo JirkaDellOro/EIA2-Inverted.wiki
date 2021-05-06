@@ -41,7 +41,7 @@ Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stuf
 Sei bestrebt, deine Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
 
 ### §IX
-Damit wir Ihnen auch richtig gut und schnell helfen können, beachte Folgendes
+Damit wir dir auch richtig gut und schnell helfen können, beachte Folgendes
 
 - kopiere deinen Code nicht in den Post (da geht die Formatierung etc. verloren)  
 - sondern lade ihn in dein Remote-Repo (da haben wir die Farbkennzeichnungen und Zeilennummern)  
