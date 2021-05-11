@@ -6,7 +6,7 @@
 [L02.2_Memory](L02_Memory)  
 [L03_MemorySettings](L03_MemorySettings)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
-[L08.2_Canvas:Blumenwiese](L08.2_Canvas:Blumenwiese)  
+[L08.2_Blumenwiese:Canvas](L08.2_Blumenwiese:Canvas)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
