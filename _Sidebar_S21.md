@@ -8,6 +8,7 @@
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 [L08.2_Blumenwiese: Canvas](L08.2_BlumenwieseCanvas)  
 [L09.1_OldMacDonaldsFarm](L09.1_OldMacDonaldsFarm)  
+[L09.2_Blumenwiese: Classes](L09.2_Blumenwiese:Classes)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
