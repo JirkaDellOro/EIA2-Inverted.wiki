@@ -38,7 +38,7 @@ Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stuf
 |Lösung unzureichend	|  +1 |
 |zureichende Lösung nachgereicht oder unzureichende korrigiert	|   -1 |
 
-Sei bestrebt, deine Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
+Sei bestrebt, deine Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren. Wenn Du eine Lösung nachreichst oder korrigierst, musst Du dein Betreueri explizit darauf hinweisen.
 
 ### §IX
 Damit wir dir auch richtig gut und schnell helfen können, beachte Folgendes
