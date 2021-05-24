@@ -6,12 +6,12 @@ Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen.
 ### §I
 Die Bearbeitung der Aufgaben setzt intensive eigenständige Recherchen voraus, teilweise enthalten die Aufgaben Tipps zur Recherche. Experimentiere weiter mit den Inhalten, auch wenn die gestellte Aufgabe bereits gelöst ist. Stecke dir selbst weitere Ziele!
 ### §II
-Du darfst sämtliche Quellen nutzen, die dir zur Verfügung stehen, auch deine Kommilitonen und deren Arbeiten auf der Kursseite. Ein reger Wissensaustausch wird empfohlen, ebenso wie die Bildung von Lerngruppen. Achte aber sehr darauf, dass Du die Lösungen selbst entwickelst und nicht nur kopierst, sonst stellt sich kein Lerneffekt ein. Notiere bei allen Abgaben am Link im Steckbrief, mit wem Du zusammengearbeitet oder an wem Du dich orientiert hast.  
+Du darfst sämtliche Quellen nutzen, die dir zur Verfügung stehen, auch deine Kommilitonis und deren Arbeiten auf der Kursseite. Ein reger Wissensaustausch wird empfohlen, ebenso wie die Bildung von Lerngruppen. Achte aber sehr darauf, dass Du die Lösungen selbst entwickelst und nicht nur kopierst, sonst stellt sich kein Lerneffekt ein. Notiere bei allen Abgaben am Link im Steckbrief, mit wem Du zusammengearbeitet oder an wem Du dich orientiert hast.  
 **Unsere Joker sollen an die richtige Adresse gehen, gib also bitte die Quelle an.**
 ### §III
-Bei dringenden technischen Problemen und inhaltlichen Fragen klingest Du uns einfach in Discord an. Ist keiner da oder Du brauchst nicht sofort eine Antwort, eröffnest Du einen Issue im Repository der Veranstaltung. Wende dich bei persönlichen Problemen, beispielsweise bei einem nicht selbst zu verantwortendem Verzug bei der Abgabe, direkt an deine Betreuer. Falls die Probleme auf dieser Ebene nicht gelöst werden können, wenden dich an den Professor.
+Bei dringenden technischen Problemen und inhaltlichen Fragen klingest Du uns einfach in Discord an. Ist niemand da oder Du brauchst nicht sofort eine Antwort, eröffnest Du einen Issue im Repository der Veranstaltung. Wende dich bei persönlichen Problemen, beispielsweise bei einem nicht selbst zu verantwortendem Verzug bei der Abgabe, direkt an dein Betreueri. Falls die Probleme auf dieser Ebene nicht gelöst werden können, wenden dich an den Professor.
 ### §IV
-Publiziere zumindest ein grobes Konzept am Abend vor dem Praktikum auf der Kursseite, dann können wir uns das im Praktikum anschauen und darüber sprechen. Es ist für die Betreuer nicht möglich zu unterstützen, wenn Sie nicht erkennen können, was Du vorhast. Halte dir Papier und Bleistift bereit, um auch während des Praktikums zu planen und zu skizzieren.
+Publiziere zumindest ein grobes Konzept am Abend vor dem Praktikum auf der Kursseite, dann können wir uns das im Praktikum anschauen und darüber sprechen. Es ist für die Betreueris nicht möglich zu unterstützen, wenn Sie nicht erkennen können, was Du vorhast. Halte dir Papier und Bleistift bereit, um auch während des Praktikums zu planen und zu skizzieren.
 ### §V
 Beachte die Stilvorgaben (siehe [Booklet](https://jirkadelloro.github.io/EIA2-Inverted/X01_Appendix#3-production), der Code soll dadurch weitestgehend selbsterklärend sein. Nutze Kommentare sparsam. Beachte die Fehlermeldungen und Warnungen des Compilers und des Linters. Eliminiere diese vollständig, indem Du deinen Code entsprechend korrigierst. Bevor Du Code in das Repository übernimmst (commit), lasse immer eine automatische Formatierung (Alt+Shift+F) durchführen!
 ### §VI
@@ -24,7 +24,7 @@ Aufgabe: <Nummer und Titel der Aufgabe>
 Name: <Dein Name>
 Matrikel: <Deine Matrikelnummer>
 Datum: <Datum der letzten Bearbeitung>
-Quellen: <Kommilitonen mit denen Du zusammengearbeitet hast oder von denen Du dich inspirieren ließest>
+Quellen: <Kommilitonis mit denen Du zusammengearbeitet hast oder von denen Du dich inspirieren ließest>
 */
 ```
 ### §VIII
@@ -41,7 +41,7 @@ Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stuf
 Sei bestrebt, deine Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren. Wenn Du eine Lösung nachreichst oder korrigierst, musst Du dein Betreueri explizit darauf hinweisen.
 
 ### §IX
-Damit wir dir auch richtig gut und schnell helfen können, beachte Folgendes
+Hilf uns dir zu helfen, beachte dazu Folgendes
 
 - kopiere deinen Code nicht in den Post (da geht die Formatierung etc. verloren)  
 - sondern lade ihn in dein Remote-Repo (da haben wir die Farbkennzeichnungen und Zeilennummern)  
