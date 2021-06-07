@@ -10,7 +10,7 @@
 [L09.1_OldMacDonaldsFarm](L09.1_OldMacDonaldsFarm)  
 [L09.2_Blumenwiese: Classes](L09.2_BlumenwieseClasses)  
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
-[L10.2_Blumenwiese:Polymorphie](L10.2_Blumenwiese:Polymorphie)  
+[L10.2_Blumenwiese: Polymorphie](L10.2_BlumenwiesePolymorphie)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
