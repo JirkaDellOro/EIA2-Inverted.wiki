@@ -11,7 +11,7 @@
 [L09.2_Blumenwiese: Classes](L09.2_BlumenwieseClasses)  
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_Blumenwiese: Polymorphie](L10.2_BlumenwiesePolymorphie)  
-[L11.1_Blumenwiese: Advanced](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L11_Blumenwiese:Advanced)  
+[L11.1_Blumenwiese: Advanced](L11.1_BlumenwieseAdvanced)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
