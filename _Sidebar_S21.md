@@ -12,7 +12,7 @@
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_Blumenwiese: Polymorphie](L10.2_BlumenwiesePolymorphie)  
 [L11.1_Blumenwiese: Advanced](L11.1_BlumenwieseAdvanced)  
-[L11.2_Blumenwiese: Intelligent](L11.1_BlumenwieseIntelligent)  
+[L11.2_Blumenwiese: Intelligent](L11.2_BlumenwieseIntelligent)  
 
 <!-- 
 [L02_MiniUno](L02_MiniUno)  
