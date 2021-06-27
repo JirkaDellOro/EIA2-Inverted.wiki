@@ -8,12 +8,14 @@ Für die erste Probeversion genügt es, wenn ein Fußballfeld dargestellt wird, 
 
 Sobald ein Spieler am Ball angekommen ist, stoppt sämtliche Bewegung in der Simulation, als ob die Zeit stillstünde. Sodann kann Jogi auf eine Stelle im Monitor klicken, an die der Spieler den Ball schießen soll. Sobald der Klick ausgeführt wurde, läuft die Zeit weiter und der der Ball rollt, zunächst schnell, dann langsamer werdend, in die Nähe der Zielposition. Denn die Spieler verfügen auch über unterschiedliche Präzision, daher kann der Ball durchaus woanders zum Liegen kommen, auch ins Aus rollen und Fernschüsse auf das Tor gehen eher daneben.
 
-Durch Interaktion mit Hilfe der Maus und der Tastatur kann sich Jogi für jeden Spieler die Trickotnummer und die spielrelevanten Werte anzeigen lassen, den Spieler aus dem Spiel entfernen oder einen neuen Spieler auf eine bestimmte Ausgangsposition im Spielfeld schicken. Außerdem kann er die Minimal- und Maximalwerte für Sprintgeschwindigkeit und Präzision angeben, innerhalb derer die Werte der individuellen Eigenschaften der Spieler zufällig zugewiesen werden. Ach... und er möchte die Trickotfarben der Manschaften frei bestimmen! Allerdigns mag er mit Zahlen nicht so gerne umgehen, daher sollte das alles möglichst leicht und intuitiv zu machen sein.
+Durch Interaktion mit Hilfe der Maus und der Tastatur kann sich Jogi für jeden Spieler die Trickotnummer und die spielrelevanten Werte anzeigen lassen, den Spieler aus dem Spiel entfernen oder einen neuen Spieler auf eine bestimmte Ausgangsposition im Spielfeld schicken. Außerdem kann er die Minimal- und Maximalwerte für Sprintgeschwindigkeit und Präzision angeben, innerhalb derer die Werte der individuellen Eigenschaften der Spieler zufällig zugewiesen werden. Ach... und er möchte die Trickotfarben der Manschaften frei bestimmen! Allerdings mag er mit Zahlen nicht so gerne umgehen, daher sollte das alles möglichst leicht und intuitiv mit Hilfe von Formularelementen zu machen sein.
 
 Permanent wird der Spielstand angezeigt und welcher Spieler gerade in Ballbesitz ist. Und es bewegen sich noch ein Schiedsrichter auf dem Spielfeld und zwei Linienrichter am Spielfeldrand. Diese spielen aber natürlich nicht mit.
 
 Deine Aufgabe ist es nun, diese erste Probeversion zu konzipieren und zu produzieren, die wenigstens das Besprochene sinnvoll nutzbar abbildet.
 
-## Tipps
+## Hinweise
 - es genügt völlig, das Spielfeld in der Aufsicht darzustellen.
+- der Ball rollt immer flach am Boden, die dritte Dimension ist zunächst irrelevant. 
 - um einen Punkt P1 um einen bestimmten Betrag a in Richtung eines anderen Punktes P2 zu verschieben, bestimme den Differenzvektor D = P2 - P1 und dessen Länge l, skaliere ihn um den Faktor a/l und addiere ihn auf P1 um die neue Position von P1 zu erhalten.
+- Alle Spieler und die Schiedsrichter sollen im Hauptprogramm in einem einzigen Array verwaltet werden.
