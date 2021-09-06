@@ -1,5 +1,7 @@
-# Aufgaben S21
+# Aufgaben W21
 [L00_Preparation](L00_Preparation)  
+
+<!-- 
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01.2_Boxes](L01_Boxes)  
 [L02.1_EventInspector](L02_EventInspector)  
@@ -15,8 +17,6 @@
 [L11.2_Blumenwiese: Intelligent](L11.2_BlumenwieseIntelligent)  
 [Abschlussarbeit S21](Abschlussarbeit-S21)
  
-
-<!-- 
 [L02_MiniUno](L02_MiniUno)  
 [L03_Hexenkessel: Formular](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L03_Hexenkessel:Formular)  
 [L04_Hexenkessel: Datenstruktur](https://github.com/JirkaDellOro/EIA2-Inverted/wiki/L04_Hexenkessel:Data)  
