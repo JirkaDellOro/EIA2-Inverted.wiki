@@ -1,4 +1,5 @@
 # Willkommen beim EIA2-Aufgabenwiki!
+<sub>Gegendert mit dem geschlechtergerechten Neutrum https://jirkadelloro.github.io/Neutrum.pdf</sub>
 
 Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen...
 
