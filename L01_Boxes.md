@@ -3,7 +3,7 @@
 1. Stelle die zu erwartende Ausgabe grafisch auf Papier dar.
 1. Bringe schließlich den Code zum Laufen und überprüfe das Ergebnis.
 1. Verfolge den Verlauf im Debugger. Bestimme Abweichungen zu deiner Erwartung und erkläre diese. Experimentiere mit den Möglichkeiten des Debuggers.
-1. Konstruiere ein ausführliches Aktivitätsdiagramm für den Programmablauf. Nutze dafür das [EIA2-Booklet](https://github.com/JirkaDellOro/EIA2-Inverted/blob/master/X01_Appendix/EIA2-Inverted_Booklet.pdf) sowie das Beispiel aus der ersten Aufgabe.
+1. Konstruiere ein ausführliches Aktivitätsdiagramm für den Programmablauf. Nutze dafür das [EIA2-Booklet](https://github.com/JirkaDellOro/EIA2-Inverted/blob/master/X01_Appendix/EIA2-Inverted_Booklet.pdf) sowie das Beispiel aus der ersten Lektion.
 
 ## TypeScript
 ```typescript
