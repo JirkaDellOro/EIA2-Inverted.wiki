@@ -3,6 +3,7 @@
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01.2_Boxes](L01_Boxes)  
 [L02.1_EventInspector](L02_EventInspector)  
+[L02.2_SequenzMemory](L02_SequenzMemory)  
 
 <!-- 
 [L02.2_Memory](L02_Memory)  
