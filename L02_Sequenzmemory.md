@@ -1,22 +1,20 @@
 # Aufgabe
-Konzipiere ein kleines Memoryspiel als Web-App für Desktoprechner, Tablets und Smartphones, bei dem sich ein Spieler die zufällige Position von Zeichen merken und diese in einer bestimmten Reihenfolge aufdecken muss, nachdem sie verdeckt wurden.
+Konzipiere eine kleine Variante des Spiels "Memory" als Web-App für Desktoprechner, Tablets und Smartphones, bei dem sich ein Spieleri die zufällige Position von Zeichen merken und diese in einer bestimmten Reihenfolge aufdecken muss, nachdem sie verdeckt wurden.
 
-Zu Beginn eines Spiels kann der Spieler selbst eine Sequenz eingeben oder wählen, dass er mit einer von 10 (oder mehr) vordefinierten Sequenzen spielen will. Eine solche Sequenz könnte beispielsweise die Zeichenkette "EIA2-Inverted" sein. Weiterhin kann er die Zeit angeben, die ihm für das Spiel zur Verfügung steht und die Zeit, die ihm die zufällig durchmischte Zeichenfolge zu Beginn gezeigt wird. Im Beispiel könnte diese durchmischte Folge derart aussehen: "vAntIde-2IEre".
+Zu Beginn wird per `prompt` eine Sequenz erfragt, die das Spieleri selbst eingibt. Eine solche Sequenz könnte beispielsweise die Zeichenkette "EIA2-Inverted" sein.
 
-Dann startet das Spiel und die Zeichenfolge wird für die Dauer der angegebenen Zeit gezeigt, eine Interaktion ist in dieser Zeit nicht möglich. Dann werden die Zeichen, an gleicher Position verharrend, verdeckt. An ihrer Stelle sind nun gleichfarbige und gleichförmige Flächen zu sehen, die per Klick oder Touch aufgedeckt werden können. Aufgabe des Spielers ist es nun, die Zeichen in der korrekten Reihenfolge der Ausgangssequenz aufzudecken. Im Beispiel muss er also zuerst die Fläche an der Position des "E" aufdecken, dann eines der großen "I"s, dann das "A" usw. Verlässt der Spieler die korrekte Sequenz indem er ein falsches Zeichen aufdeckt, erhält er für zwei Sekunden ein sinnvolles optisches Feedback, danach werden alle Flächen wieder verdeckt. Innerhalb der vorgegebenen Zeit muss er die Sequenz vollständig aufdecken, sonst gilt das Spiel als verloren. Gelingt es ihm aber, erhält er positives optisches Feedback. Während des Spiels werden die Zeiten, rückwärts laufend, in Sekunden auf dem Bildschirm angezeigt. 
-
-Für den Spieler wird es voraussichtlich hilfreich und motivierend sein, wenn er zusätzlich permanent die korrekte Sequenz auf dem Bildschirm sieht und farblich markiert darin die Zeichen, die er gerade bereits erfolgreich aufgedeckt hat. Außerdem solle er noch eine kleine Hilfefunktion nutzen können: Genau einmal im Spiel kann er eine Taste auf dem Keyboard halten. Solange er diese hält, wenigstens aber zwei Sekunden, erscheinen die entsprechenden Zeichen in der durchmischten Sequenz aufgedeckt. 
+Dann startet das Spiel und es wird für kurze Zeit die Zeichenfolge angezeigt, die Buchstaben sind aber zufällig durchmischte. Im Beispiel könnte diese durchmischte Folge derart aussehen: "vAntIde-2IEre". Eine Interaktion ist in dieser Zeit nicht möglich. Nach Ablauf der Zeit werden die Zeichen, an gleicher Position verharrend, verdeckt. An ihrer Stelle sind nun gleichfarbige und gleichförmige Flächen zu sehen, die per Klick oder Touch aufgedeckt werden können. Aufgabe des Spieleris ist es nun, die Zeichen in der korrekten Reihenfolge der Ausgangssequenz aufzudecken. Im Beispiel muss es also zuerst die Fläche an der Position des "E" aufdecken, dann eines der großen "I"s, dann das "A" usw. Verlässt das Spieleri die korrekte Sequenz indem es ein falsches Zeichen aufdeckt, erhält es für zwei Sekunden ein sinnvolles Feedback, danach werden alle Flächen wieder verdeckt. Innerhalb einer vorgegebenen Zeit muss die Sequenz vollständig aufgedeckt werden, sonst gilt das Spiel als verloren. Im Erfolgsfall wird dagegen positives Feedback gegeben. Während des Spiels werden die Zeiten, rückwärts laufend, in Sekunden auf dem Bildschirm angezeigt. 
 
 ## Alternative Ablaufsteuerung
 Statt einer zeitlichen Steuerung kann alternativ auch folgende Steuerung implementiert werden:
 - der Nutzer kann sich die Ausgangssequenz beliebig lange anschauen und klickt auf einen Button, um das Verdecken der Zeichen zu bewirken und die Interaktion zu starten.
-- Nach einer bestimmten Anzahl von Fehlversuchen wird das Spiel als verloren gewertet und entsprechende Rückmeldung gegeben. Diese Anzahl kann der Spieler bei Programmstart eingeben.
+- Nach einer bestimmten Anzahl von Fehlversuchen wird das Spiel als verloren gewertet und entsprechende Rückmeldung gegeben. 
 
 # Konzeption
 Halte dich strikt an die in der Lektion geübte Reihenfolge und Syntax der Konzeption, also  
 1. Anwendungsfalldiagramm, welches einen Überblick über alle Interaktionen mit dem User und die wesentlichsten Vorgänge innerhalb des Systems darstellt,
 2. UI-Skizze mit Angaben zu HTML-Tags, CSS-Selektoren, Signalen und Listeners, 
-3. Aktivitätsdiagramme, mit Datenstrukturen, den wesentlichsten Algorithmen, Listenerregistrierungen, Signalverarbeitungen und Subaktivitäten.  
+3. Aktivitätsdiagramme, mit Datenstrukturen, den wesentlichsten Algorithmen, Listener-Registrierungen, Signalverarbeitungen und Subaktivitäten.  
 
 Achte sehr darauf, dass Du nicht lediglich die Aufgabenstellung in anderer Form wiederholst, sondern dass Du eine klare und mit der bislang in dieser Modulreihe geübten Technik durchführbare Lösung konzipierst. Eine andere mit der Technik vertraute Person muss anhand deiner Konzeption das Programm kodieren können, ohne über viel mehr als die reine Umsetzung in Code nachzudenken.
 
