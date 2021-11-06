@@ -4,6 +4,7 @@
 [L01.2_Boxes](L01_Boxes)  
 [L02.1_EventInspector](L02_EventInspector)  
 [L02.2_Sequenzmemory](L02_Sequenzmemory)  
+[L03_SequenzmemorySettings](L03_SequenzmemorySettings)  
 
 <!-- 
 [L02.2_Memory](L02_Memory)  
