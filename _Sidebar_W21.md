@@ -5,6 +5,7 @@
 [L02.1_EventInspector](L02_EventInspector)  
 [L02.2_Sequenzmemory](L02_Sequenzmemory)  
 [L03_SequenzmemorySettings](L03_SequenzmemorySettings)  
+[L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 
 <!-- 
 [L02.2_Memory](L02_Memory)  
