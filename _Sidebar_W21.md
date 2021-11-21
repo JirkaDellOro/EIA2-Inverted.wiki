@@ -6,6 +6,7 @@
 [L02.2_Sequenzmemory](L02_Sequenzmemory)  
 [L03_SequenzmemorySettings](L03_SequenzmemorySettings)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
+[L08.2_GoldenerHerbst: Canvas](L08.2_GoldenerHerbst)  
 
 <!-- 
 [L02.2_Memory](L02_Memory)  
