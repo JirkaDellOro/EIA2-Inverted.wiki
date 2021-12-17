@@ -10,6 +10,7 @@
 [L09.1_OldMacDonaldsFarm](L09.1_OldMacDonaldsFarm)   
 [L09.2_GoldenerHerbst: Classes](L09.2_GoldenerHerbstClasses) 
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
+[L10.2_GoldenerHerbst: Polymorphie](L10.2_GoldenerHerbstPolymorphie)  
 
 <!-- 
 [L02.2_Memory](L02_Memory)  
