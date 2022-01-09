@@ -11,6 +11,7 @@
 [L09.2_GoldenerHerbst: Classes](L09.2_GoldenerHerbstClasses) 
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_GoldenerHerbst: Polymorphie](L10.2_GoldenerHerbstPolymorphie)  
+[L11.1_GoldenerHerbst: Advanced](L11.1_GoldenerHerbstAdvanced)  
 
 <!-- 
 [L02.2_Memory](L02_Memory)  
