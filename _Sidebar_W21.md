@@ -12,7 +12,7 @@
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_GoldenerHerbst: Polymorphie](L10.2_GoldenerHerbstPolymorphie)  
 [L11.1_GoldenerHerbst: Advanced](L11.1_GoldenerHerbstAdvanced)  
-[L11.1_GoldenerHerbst: Finale](L11.1_GoldenerHerbstFinale)  
+[L11.2_GoldenerHerbst: Finale](L11.2_GoldenerHerbstFinale)  
 [Abschlussarbeit W21](Abschlussarbeit-W21)
 
 <!-- 
