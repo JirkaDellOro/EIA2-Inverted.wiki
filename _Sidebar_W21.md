@@ -1,3 +1,9 @@
+# Aufgaben S22
+[L00_Preparation](L00_Preparation)  
+[L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
+[L01.2_Boxes](L01_Boxes)  
+
+<!-- 
 # Aufgaben W21
 [L00_Preparation](L00_Preparation)  
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
@@ -15,7 +21,7 @@
 [L11.2_GoldenerHerbst: Finale](L11.2_GoldenerHerbstFinale)  
 [Abschlussarbeit W21](Abschlussarbeit-W21)
 
-<!-- 
+
 [L02.2_Memory](L02_Memory)  
 [L03_MemorySettings](L03_MemorySettings)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
