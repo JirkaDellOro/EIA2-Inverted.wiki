@@ -2,6 +2,7 @@
 [L00_Preparation](L00_Preparation)  
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01.2_Boxes](L01_Boxes)  
+[L02.1_EventInspector](L02_EventInspector)  
 
 <!-- 
 # Aufgaben W21
