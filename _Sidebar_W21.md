@@ -5,6 +5,7 @@
 [L02.1_EventInspector](L02_EventInspector)  
 [L02.2_Memory](L02_Memory)  
 [L03_MemorySettings](L03_MemorySettings)  
+[L04_ThunkableShoppingList](L04_ThunkableShoppingList)  
 
 <!-- 
 # Aufgaben W21
