@@ -6,6 +6,7 @@
 [L02.2_Memory](L02_Memory)  
 [L03_MemorySettings](L03_MemorySettings)  
 [L04_ThunkableShoppingList](L04_ThunkableShoppingList)  
+[L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 
 <!-- 
 # Aufgaben W21
