@@ -7,6 +7,7 @@
 [L03_MemorySettings](L03_MemorySettings)  
 [L04_ThunkableShoppingList](L04_ThunkableShoppingList)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
+[L08.2_Strand: Canvas](L08.2_Strand)  
 
 <!-- 
 # Aufgaben W21
