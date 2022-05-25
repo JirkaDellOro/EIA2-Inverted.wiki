@@ -9,6 +9,7 @@
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 [L08.2_Strand: Canvas](L08.2_Strand)  
 [L09.1_OldMacDonaldsFarm](L09.1_OldMacDonaldsFarm)   
+[L09.2_Strand: Classes](L09.2_StrandClasses) 
 
 <!-- 
 # Aufgaben W21
