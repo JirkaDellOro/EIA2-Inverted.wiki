@@ -12,6 +12,7 @@
 [L09.2_Strand: Classes](L09.2_StrandClasses) 
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_Strand: Polymorphie](L10.2_PolymorphieAnimation)  
+[L11_Strand: Interaktion](L11_StrandInteraktion)  
 
 <!-- 
 # Aufgaben W21
