@@ -3,4 +3,4 @@ Stelle auf deinem Webspace eine Mingi-Datenbank zur Verfügung, welche die Daten
 
 Ebenso können erfahrene Nutzeris die verwalteten JSON-Dateien direkt auf dem Webspace manipulieren. Da deine App zudem nun ausschließlich mit diesen Daten arbeitet, eliminiere das statische Datenfile.
 
-**Hinweis:** das Programm kann beim Start prüfen, ob die erforderlichen Collections bereits existieren und sie gegebenenfalls anzulegen. Zur Lösung der Aufgabe ist es aber auch akzeptabel, wenn sie von Hand angelegt werden.
+**Hinweis:** das Programm kann beim Start prüfen, ob die erforderlichen Collections bereits existieren und sie gegebenenfalls anlegen. Das ist simpel, zur Lösung der Aufgabe ist es aber auch akzeptabel, wenn sie von Hand angelegt werden.
