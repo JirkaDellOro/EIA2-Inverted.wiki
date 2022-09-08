@@ -4,5 +4,6 @@ Mache deine Einkaufsliste fit für die asynchrone Kommunikation mit einem Server
 ## Dateneingabe
 Deine App soll nun eine JSON-Datei einlesen können, die den Startzustand der Einkaufsliste darstellt. 
 
-**Hinweis**: In dieser Aufgabe geht es nur um die Vorbereitung des Clients. Die JSON-Datei für den Startzustand kann der Fileserver von Github-Pages liefern. Mit den Änderungsdaten des Nutzeris kann er aber nichts anfangen, sie werden jetzt einfach ignoriert. In der nächsten Aufgabe erst werden diese Information serverseitig verarbeitet.
+##Hinweis
+In dieser Aufgabe geht es nur um die Vorbereitung des Clients. Die JSON-Datei für den Startzustand kann der Fileserver von Github-Pages liefern. Mit den Änderungsdaten des Nutzeris kann er aber nichts anfangen, sie werden jetzt einfach ignoriert. In der nächsten Aufgabe erst werden diese Information serverseitig verarbeitet.
 
