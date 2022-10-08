@@ -1,12 +1,10 @@
 # Aufgabe
-Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen in der Browserkonsole ausgibt. Die einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und Objekt gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht.
-
-Erstelle eine Tracetable zum Programm und verfolge dabei wenigstens die Erstellung der ersten beiden Zeilen des Gedichtes.  
- 
-Dokumentiere das Programm. Konstruiere hierfür ein ausführliches Aktivitätsdiagramm für den Programmablauf. Nutze dafür das [EIA2-Booklet](https://github.com/JirkaDellOro/EIA2-Inverted/blob/master/X01_Appendix/EIA2-Inverted_Booklet.pdf) sowie das Beispiel aus der ersten Lektion.
+1. Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen in der Browserkonsole ausgibt. Die einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und Objekt gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht.  
+1. Erstelle eine Tracetable zum Programm und verfolge dabei wenigstens die Erstellung der ersten beiden Zeilen des Gedichtes.  
+1. Dokumentiere das Programm. Konstruiere hierfür ein ausführliches Aktivitätsdiagramm für den Programmablauf. 
 
 # Vorgehensweise
-Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Das ist der Grund für die große Länge dieser Seite, es wird eine Lösung und Anleitung präsentiert. Die Aufgabe dagegen ist nur der kleine Absatz oben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die unten vorgegebenen Schritte nicht unreflektiert ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus, der zur Übung erdacht wurde, zur Lösung der Aufgabe noch viele weitere gibt, auch bessere.
+Es geht bei dieser Aufgabe darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Das ist der Grund für die große Länge dieser Seite, es wird eine Lösung und Anleitung präsentiert. Die eigentliche Aufgabe eigentliche dagegen ist nur der erste kleine Absatz oben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Bedenke, dass es neben diesem Algorithmus, der zur Übung erdacht wurde, zur Lösung der Aufgabe noch viele weitere gibt, auch bessere.
 
 ## Grundstruktur anlegen
 1. Öffne dein EIA2-Ordner in VSCode und führe zuerst eine Pull-Aktion oder Sync-Aktion durch, um den letzten Stand deines Repositories auf deinen lokalen Rechner zu holen. Das solltest Du immer machen, wenn Du dich an die Arbeit machst, vielleicht hattest Du zwischenzeitlich eine Änderung mit Hilfe des Web-Interfaces von Github durchgeführt, die noch nicht bei dir lokal angekommen ist. Wenn Du später in einem Team arbeitest, werden andere das Remote-Repository verändert haben.
@@ -74,7 +72,7 @@ Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts s
   - Deaktiviere die Ausgabe der Zufallszahl in der Funktion
 - Aktiviere wieder die Ausgabe des Funktionsergebnisses in der Schleife
 
-## Ergebnis überprüfen
+## Ergebnis überprüfen und veröffentlichen
 Im unwahrscheinlichen Fall, dass alles optimal verlaufen ist, erhältst Du nun Ausgaben analog zu dieser, aber immer unterschiedliche
 ```plaintext
 Snape liebt Lupin
@@ -84,7 +82,15 @@ Hagrid braut Hogwarts
 Ron hasst die Karte des Rumtreibers
 Hermine studiert den Grimm
 ```
-Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Zeig deinen Betreuern deinen Code und lass' uns gemeinsam tüfteln! In jedem Fall also: Synchronisiere dein lokales Repository mit Github, prüfe die Veröffentlichung auf Github-Pages und poste den Link in deinen Steckbrief. Achte auf das target-Attribut des Links, damit sich dein Programm in einem eigenen Tab öffnet.
+Synchronisiere dein lokales Repository mit Github, prüfe die Veröffentlichung auf Github-Pages und poste den Link in deinen Steckbrief. Achte auf das target-Attribut des Links, damit sich dein Programm in einem eigenen Tab öffnet.  
+
+## Tracetable zeichnen
+Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Jetzt sollst Du ohnehin die Tracetable zeichnen, dabei findest Du sicher den Fehler. Nutze den Debugger, um die Werte tatsächlich zu verfolgen, der kann das richtig gut. Außerdem musst Du üben, den Debugger zu nutzen, er ist dein wichtigster Helfer.  
+Falls dein Programm weiterhin fehlerhaft sein sollte, zeig es deinem Betreueri deinen Code und tüftelt gemeinsam! 
+
+## Aktivitätsdiagramm zeichnen
+Bei der Erstellung der Tracetable solltest Du den Algorithmus nun gut durchdrungen haben. Bringe ihn jetzt in die Form eines Aktivitätsdiagrammes. Nutze dafür das [EIA2-Booklet](https://github.com/JirkaDellOro/EIA2-Inverted/blob/master/X01_Appendix/EIA2-Inverted_Booklet.pdf) und orientiere dich am Beispiel aus der ersten Lektion.  
+Beachte, dass hier nachträglich dokumentiert wird. In Zukunft musst Du aber mit der Diagrammarbeit beginnen und erst danach mit der Implementation. Dann hast Du bereits einen Algorithmus angedacht, der noch implementiert werden muss und das Diagramm dient hinterher, entsprechend korrigiert, immer noch als Dokumentation.
 
 ## Mitnehmen
 Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösungsweges sollte dir klar sein
@@ -95,5 +101,7 @@ Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösun
 - was bei der Übergabe von Werten komplexen Typs an eine Funktion passiert (Value vs. Reference)
 - wie Du Zufallszahlen erzeugen und nutzen kannst
 - wie Du Element aus einem Array an einer beliebigen Stelle herausschneidest
+- wie Du mit dem Debugger arbeitest
+- wie ein Aktivitätsdiagramm aufgebaut ist und welche Bedeutung die grundlegendsten grafischen Elemente haben
 
 Sollte davon etwas noch unklar sein: bitte hake unbedingt bei deinen Betreuern nach!
