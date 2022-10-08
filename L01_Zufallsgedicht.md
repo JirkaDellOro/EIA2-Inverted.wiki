@@ -88,10 +88,12 @@ Synchronisiere dein lokales Repository mit Github, prüfe die Veröffentlichung 
 ## Tracetable zeichnen
 Wahrscheinlich aber ist irgendwo etwas schief gelaufen... macht nichts. Jetzt sollst Du ohnehin die Tracetable zeichnen, dabei findest Du sicher den Fehler. Nutze den Debugger, um die Werte tatsächlich zu verfolgen, der kann das richtig gut. Außerdem musst Du üben, den Debugger zu nutzen, er ist dein wichtigster Helfer.  
 Falls dein Programm weiterhin fehlerhaft sein sollte, zeig es deinem Betreueri deinen Code und tüftelt gemeinsam! 
+Poste auch die Tracetable zusammen mit deiner Lösung und verlinke sie im Steckbrief.
 
 ## Aktivitätsdiagramm zeichnen
 Bei der Erstellung der Tracetable solltest Du den Algorithmus nun gut durchdrungen haben. Bringe ihn jetzt in die Form eines Aktivitätsdiagrammes. Nutze dafür das [EIA2-Booklet](https://github.com/JirkaDellOro/EIA2-Inverted/blob/master/X01_Appendix/EIA2-Inverted_Booklet.pdf) und orientiere dich am Beispiel aus der ersten Lektion.  
 Beachte, dass hier nachträglich dokumentiert wird. In Zukunft musst Du aber mit der Diagrammarbeit beginnen und erst danach mit der Implementation. Dann hast Du bereits einen Algorithmus angedacht, der noch implementiert werden muss und das Diagramm dient hinterher, entsprechend korrigiert, immer noch als Dokumentation.
+Poste auch das Aktivitätsdiagramm und verlinke es im Steckbrief.
 
 ## Mitnehmen
 Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösungsweges sollte dir klar sein
