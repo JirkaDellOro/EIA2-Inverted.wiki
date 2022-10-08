@@ -58,6 +58,7 @@ Alohomora
 ## Funktion implementieren
 Strukturell arbeitet dein Programm bereits, inhaltlich tut es aber noch nichts sinnvolles. Die Arrays mit den vorgegebenen Worten werden noch gar nicht verwendet und deine Funktion `getVerse`, die einzelne Verse ausspucken soll, liefert immer den gleichen Wert. Das soll sich jetzt ändern. Ab hier musst Du allerdings auch ein wenig selbst recherchieren und mit überlegen, die Schritte sind nicht mehr in allen Details ausgeführt.
 - Füttere die Funktion nun mit deinen Arrays, nicht mit den leeren
+- Achte darauf, dass innerhalb der Funktion mit den Parametern gearbeitet wird, nicht mit den Variablen, die außerhalb deklariert wurden!
 - Setze Kommentarmarker `//` vor alle Konsolenausgaben, damit die Konsole wieder überschaubar wird (Shortcut Strg + #)
 - Erweitere den Funktionskörper. Darin...
   - Lege eine Variable vom Typ `string`, die einen Vers aufnehmen soll und initialisiere sie mit einem leeren String `""`
