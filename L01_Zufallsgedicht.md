@@ -104,4 +104,4 @@ Nach der Bearbeitung dieser Aufgabe und der Beschreitung des vorgegebenen Lösun
 - wie Du mit dem Debugger arbeitest
 - wie ein Aktivitätsdiagramm aufgebaut ist und welche Bedeutung die grundlegendsten grafischen Elemente haben
 
-Sollte davon etwas noch unklar sein: bitte hake unbedingt bei deinen Betreuern nach!
+Sollte davon etwas noch unklar sein: bitte hake unbedingt bei deinem Betreueri nach!
