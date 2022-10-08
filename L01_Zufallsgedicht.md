@@ -1,6 +1,10 @@
 # Aufgabe
 Schreibe ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen in der Browserkonsole ausgibt. Die einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und Objekt gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht.
 
+Erstelle eine Tracetable zum Programm und verfolge dabei wenigstens die Erstellung der ersten beiden Zeilen des Gedichtes.  
+ 
+Dokumentiere das Programm. Konstruiere hierfür ein ausführliches Aktivitätsdiagramm für den Programmablauf. Nutze dafür das [EIA2-Booklet](https://github.com/JirkaDellOro/EIA2-Inverted/blob/master/X01_Appendix/EIA2-Inverted_Booklet.pdf) sowie das Beispiel aus der ersten Lektion.
+
 # Vorgehensweise
 Es geht bei dieser Aufgabe nur darum, Fingerfertigkeit beim Schreiben von Code zu erlangen, bekannte Strukturen zu wiederholen und den technischen Aufbau zu üben. Deswegen ist ein Algorithmus und die einzelnen Schritte zum Lösen der Aufgabe vorgegeben. Das ist der Grund für die große Länge dieser Seite, es wird eine Lösung und Anleitung präsentiert. Die Aufgabe dagegen ist nur der kleine Absatz oben. Bei späteren Aufgaben sollst Du natürlich vordringlich selbst die Lösung entwickeln. Arbeite daher die unten vorgegebenen Schritte nicht unreflektiert ab, sondern überlege, was sie bewirken, damit Du die Erkenntnisse später übertragen kannst. Bedenke, dass es neben diesem Algorithmus, der zur Übung erdacht wurde, zur Lösung der Aufgabe noch viele weitere gibt, auch bessere.
 
