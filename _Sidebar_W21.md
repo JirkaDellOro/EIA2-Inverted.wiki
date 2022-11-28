@@ -7,6 +7,7 @@
 [L05_Einkaufsliste_Client](L05_Einkaufsliste_Client)  
 [L06_Einkaufsliste_DatabaseServer](L06_Einkaufsliste_DatabaseServer)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
+[L08.2_Vogelhaus: Canvas](L08.2_Vogelhaus)  
 <!-- 
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01.2_Boxes](L01_Boxes)  
