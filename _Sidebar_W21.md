@@ -9,6 +9,7 @@
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 [L08.2_Vogelhaus: Canvas](L08.2_Vogelhaus)  
 [L09.1_OldMacDonaldsFarm](L09.1_OldMacDonaldsFarm)   
+[L09.2_Vogelhaus: Classes](L09.2_VogelhausClasses) 
 <!-- 
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01.2_Boxes](L01_Boxes)  
