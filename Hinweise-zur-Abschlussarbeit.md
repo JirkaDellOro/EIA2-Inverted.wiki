@@ -1,6 +1,7 @@
 Gehe bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
 # Hilfe
   * Nutze weiter Github um mit deinen Betreueris zu kommunizieren. Wir stehen bereit und freuen uns, helfen zu können. Dies gilt für die Konzeption ebenso wie für die Produktion.
+  * Lege für deine Abschlussarbeit ein neues Repository an.
   * Stelle dabei sicher, dass Du die aktuellen Daten leicht zugänglich gemacht hast. Versieh die Anfrage gleich mit allen erforderlichen Links, so dass wir nicht suchen und raten müssen.
   * Wenn wir Pull-Requests erstellen, 'merge' diese nicht gleich in dein Repository, sondern schaue dir die Änderungen an. Möglicherweise hinterlassen wir nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, werden wir das explizit mitteilen.
 
@@ -26,7 +27,7 @@ Interaktionen nicht möglich sind.
 
 # Produktion
   * Erst wenn deine Konzeption ein funktionsfähiges System darstellt und obigem Merksatz nahe kommt, beginne mit der Produktion.
-  * Implementiere deine Abschlussarbeit syntaktisch korrekt gemäß deiner technischen Analyse und nach den festgelegten Stil-Regeln mit Hilfe von Typescript, HTML und CSS, sowie gegebenenfalls Nodejs und MongoDB.
+  * Implementiere deine Abschlussarbeit syntaktisch korrekt gemäß deiner technischen Analyse und nach den festgelegten Stil-Regeln mit Hilfe von Typescript, HTML und CSS sowie MingiDB.
   * Teste die Applikation regelmäßig, ausgiebig und frühzeitig. Lasse auch andere Personen testen um festzustellen, ob die Anwendung bedienbar und fehlertolerant ist.
   * Achte darauf, dass Du deinen Code häufig in dein Repository überträgst und dabei sinnvolle Commit-Nachrichten schreibst. Übertrage ihn dann auch gleich auf Github!
 
@@ -37,7 +38,7 @@ Interaktionen nicht möglich sind.
   * Stelle zudem auf diese Art auch ein gepacktes Archiv zur Verfügung, welches folgende Daten enthält
     * Das Designdokument 
     * Die Projektordner inklusive aller erforderlichen Dateien, also auch Bild- und Audiodaten
-    * Eine kurze Anleitung zur Installation der Anwendung unter Berücksichtigung der erforderlichen Dienste (z.B. Heroku, MongoDB etc.) 
+    * Eine kurze Anleitung zur Installation der Anwendung unter Berücksichtigung der erforderlichen Dienste (z.B. MingiDB etc.) 
     * Eine kurze Anleitung zur Interaktion mit der Anwendung
 
 ## Spielerische Anwendung
