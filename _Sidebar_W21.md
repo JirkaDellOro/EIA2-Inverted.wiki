@@ -13,6 +13,7 @@
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_Vogelhaus: Polymorphie](L10.2_PolymorphieAnimation)  
 [L11_Vogelhaus: Advanced](L11_VogelhausAdvanced)  
+[Abschlussarbeit: Feuerwerk!](AbschlussarbeitFeuerwerk)
 <!-- 
 [L01.1_Zufallsgedicht](L01_Zufallsgedicht)  
 [L01.2_Boxes](L01_Boxes)  
