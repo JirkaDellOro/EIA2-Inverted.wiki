@@ -3,7 +3,6 @@
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
 <!-- 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
-[L01_Zufallsgedicht](L01_Zufallsgedicht)  
 [L02_EventInspector](L02_EventInspector)  
 [L03_Einkaufsliste_Formular](L03_Einkaufsliste_Formular)  
 [L04_Einkaufsliste_Datenstruktur](L04_Einkaufsliste_Datenstruktur)  
