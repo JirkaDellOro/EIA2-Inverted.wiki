@@ -6,4 +6,5 @@ Ein Beispiel: Kevin wohnt mit Lydia und Oliver in einer WG. Er meint, dass das K
 In dieser ersten Teilaufgabe geht es zunächst nur um die Oberfläche. Was im System geschieht, insbesondere damit alle Nutzeris auf die gleiche Liste zugreifen können, wird Gegenstand der weiteren Lektionen sein.
 
 Erstelle ein Use-Case-Diagramm für die Web-App mit der oben angeführte Funktionalität und ein Scribble für ein User-Interface, das die Bedienung erlaubt. Markiere dabei, an welchen Elementen EventListener installiert werden sollen. Sie dienen dir später als Einstiegspunkte in die Algorithmen.  
-Produziere dann die Oberfläche vollständig mit HTML und CSS, setze dabei schon einige Aufgaben als Platzhalter zur Demonstration ein. Fange die Ereignisse bei der Interaktion ab und lasse das System mit aussagekräftigen Konsolenausgaben reagieren. Ein Aktivitätsdiagramm ist hierzu nicht erforderlich, da noch keine nennenswerten Algorithmen zum Einsatz kommen.
+Produziere dann die Oberfläche vollständig mit HTML und CSS, setze dabei schon einige Aufgaben als Platzhalter zur Demonstration ein. Fange die Ereignisse bei der Interaktion ab und lasse das System mit aussagekräftigen Konsolenausgaben reagieren.  
+Ein Aktivitätsdiagramm ist hierzu nicht erforderlich, da noch keine nennenswerten Algorithmen zum Einsatz kommen.
