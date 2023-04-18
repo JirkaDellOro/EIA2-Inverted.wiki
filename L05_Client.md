@@ -1,6 +1,6 @@
 # Aufgabe
 ## Kommunikation
-Mache deine App fit für die asynchrone Kommunikation mit einem Server. Die Änderungen, die ein Nutzeri Liste vornimmt, sollen im Hintergrund einem später noch zu implementierenden Server mitgeteilt werden, ohne dass dabei die Seite verlassen wird. Zudem erhält es ein optisches Signal, dass den Datenversand deutlich macht.
+Mache deine App fit für die asynchrone Kommunikation mit einem Server. Die Änderungen, die ein Nutzeri vornimmt, sollen im Hintergrund einem später noch zu implementierenden Server mitgeteilt werden, ohne dass dabei die Seite verlassen wird. Zudem erhält es ein optisches Signal, dass den Datenversand deutlich macht.
 ## Dateneingabe
 Deine App soll nun eine JSON-Datei einlesen können, die Startdaten für die App bereitstellt. Es sollen also bereits einige Daten eingetragen sein, um die Funktionsfähigkeit testen zu können. 
 
