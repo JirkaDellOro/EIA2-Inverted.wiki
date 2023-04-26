@@ -5,7 +5,7 @@
 [L03_Aufgabenliste_Formular](L03_Aufgabenliste_Formular)  
 [L04_Aufgabenliste_Datenstruktur](L04_Aufgabenliste_Datenstruktur)  
 [L05_Client](L05_Client)  
-[L06_Einkaufsliste_DatabaseServer](L06_Einkaufsliste_DatabaseServer)  
+[L06_DatabaseServer](L06_DatabaseServer)  
 <!-- 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
 [L02_EventInspector](L02_EventInspector)  
