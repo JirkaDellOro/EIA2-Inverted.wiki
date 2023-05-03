@@ -6,6 +6,7 @@
 [L04_Aufgabenliste_Datenstruktur](L04_Aufgabenliste_Datenstruktur)  
 [L05_Client](L05_Client)  
 [L06_DatabaseServer](L06_DatabaseServer)  
+[L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 <!-- 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
 [L02_EventInspector](L02_EventInspector)  
