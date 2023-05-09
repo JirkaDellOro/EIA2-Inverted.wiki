@@ -7,6 +7,7 @@
 [L05_Client](L05_Client)  
 [L06_DatabaseServer](L06_DatabaseServer)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
+[L08.2_Luftfahrt: Canvas](L08.2_Luftfahrt)  
 
 <!-- 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
