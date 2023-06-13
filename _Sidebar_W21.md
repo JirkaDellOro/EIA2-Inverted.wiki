@@ -11,7 +11,7 @@
 [L09.1_OldMacDonaldsFarm](L09.1_OldMacDonaldsFarm)    
 [L09.2_Luftfahrt: Classes](L09.2_LuftfahrtClasses)  
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
-[L10.2_Vogelhaus: Polymorphie](L10.2_PolymorphieAnimation)  
+[L10.2_Luftfahrt: Polymorphie](L10.2_PolymorphieAnimation)  
 
 <!-- 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
