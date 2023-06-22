@@ -1,5 +1,5 @@
 # Aufgabe
-Mit den Pfeiltasten der Tastatur soll ein Nutzeri nun die Windrichtung (links/rechts) und -stärke beeinflussen können. Der Windsack und die fliegenden Objekte wie Insekten und Luftfahrer reagieren darauf. 
+Mit den Pfeiltasten der Tastatur oder per Buttons auf dem Screen soll ein Nutzeri nun die Windrichtung (links/rechts) und -stärke beeinflussen können. Der Windsack und die fliegenden Objekte wie Insekten und Luftfahrer reagieren darauf. 
 Konzipiere und implementiere eine weitere Möglichkeit, zur Interaktion mit den Luftfahreris per Maus oder Touch.
 
 # Konzeption
