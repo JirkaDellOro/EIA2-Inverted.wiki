@@ -9,9 +9,9 @@ Gehe bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
 ## Funktionale Analyse
   * Beschäftige dich zunächst noch nicht mit der Frage, wie Du dein Konzept umsetzen willst, sondern nur damit, welches Erlebnis der Nutzer haben soll und wie er mit der Anwendung interagiert.
   * Lege die Plattform (PC, Mobil), sofern nicht vorgegeben, entsprechend nachvollziehbarer Kriterien fest und dokumentiere dies.
+  * Erstelle Anwendungsfalldiagramme, für komplexere Interaktionsabläufe kannst Du auch domänenübergreifende Aktivitätsdiagramme zeichnen, mit dem Nutzer und dem/der System/e als "Schwimmbahnen" (siehe Booklet 1.2.6 Activity Partitions)
   * Erstelle Skizzen, gerne handgezeichnet, welche darstellen, was der Nutzer während des Interaktionsverlaufs sieht.
   * Beschreibe, wie und welche andere Information noch zum Nutzer gelangt, beispielsweise akustisch.
-  * Erstelle Anwendungsfalldiagramme, für komplexere Interaktionsabläufe kannst Du auch domänenübergreifende Aktivitätsdiagramme zeichnen, mit dem Nutzer und dem/der System/e als "Schwimmbahnen" (siehe Booklet 1.2.6 Activity Partitions)
   * Überlege auch, wie gegebenenfalls Objekte miteinander interagieren, und unter welchen Bedingungen bestimmte
 Interaktionen nicht möglich sind.
 
