@@ -13,6 +13,7 @@
 [L10.1_OldMacDonaldsHeritage](L10.1_OldMacDonaldsHeritage)  
 [L10.2_Luftfahrt: Polymorphie](L10.2_PolymorphieAnimation)  
 [L11_Luftfahrt: Interaktiv](L11_LuftfahrtInteraktiv)  
+[Abschlussarbeit: Eisdealer](Abschlussarbeit_Eisdealer)
 
 <!-- 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
