@@ -11,7 +11,7 @@
 - [x] Lege dir ein eigenes EIA2-Repository auf Github an und pflege dort die Ergebnisse deiner Vorbereitungen und Wochenaufgaben. Publiziere das Repository auf Pages. 
 - [x] Lege in diesem Repository einen Ordner für deinen Steckbrief an und kopiere die Dateien für die Kursseitenregistrierung hinein. Individualisere diese und publiziere sie. 
 - [x] Melde deinen Steckbrief auf der Kursseite an: https://webuser.hs-furtwangen.de/~del/EIA2   
-- [x] Achte darauf, dass Du TypeScript und den TS-Linter in VSCode installiert hast und dass Du die Dateien tsconfig.json und tslint.json von diesem Repository in deines kopiert hast.
+- [x] Achte darauf, dass Du TypeScript und den ES-Linter in VSCode installiert hast und dass Du die Dateien tsconfig.json von diesem Repository in deines kopiert hast.
 - [x] Poste jetzt ein "Ich bin startklar" oder ähnliches in den Issue zu dieser Aufgabe: https://github.com/JirkaDellOro/EIA2-Inverted/issues/349. Ganz besonders würden wir uns dabei auch über ein paar Emojis freuen, eine Auswahl findest Du hier: [emoji-cheat-sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
 
 ## Hilfreiche Werkzeuge
