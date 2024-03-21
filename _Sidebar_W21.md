@@ -1,8 +1,8 @@
 # Aufgaben S24
 [L00_Preparation](L00_Preparation)  
 
-<!--
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
+<!--
 [L02_EventInspector](L02_EventInspector)  
 [L03_Aufgabenliste_Formular](L03_Aufgabenliste_Formular)  
 [L04_Aufgabenliste_Datenstruktur](L04_Aufgabenliste_Datenstruktur)  
