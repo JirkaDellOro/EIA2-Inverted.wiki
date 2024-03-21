@@ -8,7 +8,7 @@
 - Hilf deinen Kommilitonen und beteilige dich an der Lösungsfindung. Die Betreueris sind nicht immer am Rechner und so kannst Du selbst vielleicht schon einen Beitrag leisten. Softwareentwicklung findet heute in Gemeinschaften von Leuten statt, die sich gegenseitig unterstützen.
 - [x] Schalte die `👁Watch` oben ein um dieses Repository zu beobachten.
 - [x] Clone dieses Repository auf deinen Entwicklungsrechner. So kannst Du auch die Lektionen bearbeiten, wenn Du gerade keinen Internetzugang hast. Die Inhalte unterliegen stetigen Veränderungen, stelle also sicher, dass Du dir immer die aktuelle Version pullst, bevor Du mit der Arbeit beginnst.
-- [x] Lege dir ein eigenes EIA2-Repository auf Github an und pflege dort die Ergebnisse deiner Vorbereitungen und Wochenaufgaben. Publiziere das Repository auf Pages. 
+- [x] Lege dir ein eigenes EIA2-Repository auf Github an und pflege dort die Ergebnisse deiner Vorbereitungen und Wochenaufgaben. Publiziere das Repository auf Pages.  
 <small>
 - [x] Lege in diesem Repository einen Ordner für deinen Steckbrief an und kopiere die Dateien für die Kursseitenregistrierung hinein. Individualisere diese und publiziere sie. 
 - [x] Melde deinen Steckbrief auf der Kursseite an: https://webuser.hs-furtwangen.de/~del/EIA2   
