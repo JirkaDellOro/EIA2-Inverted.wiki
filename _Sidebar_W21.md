@@ -5,6 +5,7 @@
 [L02_EventInspector](L02_EventInspector)  
 [L03_Einkaufsliste_Formular](L03_Einkaufsliste_Formular)  
 [L04_Einkaufsliste_Datenstruktur](L04_Einkaufsliste_Datenstruktur)  
+[L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 <!--
 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
