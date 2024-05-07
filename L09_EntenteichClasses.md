@@ -17,15 +17,13 @@ Implementiere die Klassen in eigenen Dateien. Implementiere die Methoden zum Zei
 Belebe deinen Ententeich durch Animation!  
 Die Insekten sollen einfach zufällig über das Bild fliegen. Einige Vögel schwimmen auf dem Teich herum, manche tauchen ab und auf, andere laufen auf dem Boden herum und so weiter. Zu jeder Zeit sollen mindesten zehn Vögel zu sehen sein, es können aber ohne große Programmänderung auch mehr werden. 
 
-Der Hintergrund mit stillstehenden Objekten soll nur einmal bei Programmstart gezeichnet und dann gespeichert werden (siehe Hinweise unten). Hiermit kannst Du bei jedem Animationsframe den Hintergrund restaurieren ohne das jedesmal aufwendige Zeichenbefehle abgearbeitet werden müssen nur um wieder den gleichen Hintergrund zu erzeugen.
-
 ### Konzeption
 Erstelle Aktivitätsdiagramme für die Bewegungsmethoden der Objekte!
 
 ### Produktion
-Implementiere die Klassen in eigenen Dateien und entferne den nun überflüssigen Code aus dem Hauptprogramm. Implementiere die Methoden zum Zeichnen und Bewegen als Objektmethoden in den Klassen. Du kannst teilweise leicht deine bereits erstellten Methoden in die Klassen verschieben und modifizieren. Das Hauptprogramm soll nicht mehr die Details der einzelnen Objekte kennen müssen um sie zu verwalten, sondern nur noch deren Methoden aufrufen.
+Implementiere die Methoden zum Bewegen als Objektmethoden in den Klassen. Das Hauptprogramm soll nun bei Empfang eines Zeitsignals den Hintergrund restaurieren, dann die Bewegungsmethoden aller beweglichen Objekte aufrufen sowie deren Zeichenmethoden. Spätestens jetzt sollten die Objekte in Arrays gespeichert sein, sodass das Hauptprogramm dabei mit Hilfe von Schleifen darüber iterieren kann.
 
-# Optimierung
+### Optimierung
 Der Hintergrund mit stillstehenden Objekten soll nur einmal bei Programmstart gezeichnet und dann gespeichert werden (siehe Hinweise unten). Hiermit kannst Du bei jedem Animationsframe den Hintergrund restaurieren ohne dass jedesmal aufwendige Zeichenbefehle abgearbeitet werden müssen nur um wieder den gleichen Hintergrund zu erzeugen.
 
 # Recherchehinweise
