@@ -6,6 +6,7 @@
 [L03_Einkaufsliste_Formular](L03_Einkaufsliste_Formular)  
 [L04_Einkaufsliste_Datenstruktur](L04_Einkaufsliste_Datenstruktur)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
+[L09_EntenteichClasses](L09_EntenteichClasses)  
 <!--
 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
