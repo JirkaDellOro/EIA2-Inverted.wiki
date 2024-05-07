@@ -7,18 +7,11 @@ Zunächst soll lediglich ein unbewegtes Bild von einem objektorientierten Progra
 Die Größe des Bildes soll für dein Smartphone optimiert sein, sich per CSS aber auch an andere Bildschirme anpassen.
 
 ### Konzeption
-Erstelle eine Konzeptzeichnung für das Gesamtbild, aus der sich schon viele Maße in Pixel entnehmen lassen. Erstelle weiterhin Detailzeichnungen für die Motive, 
-Erstelle für jede Klasse ein kleines Blockdiagramm, in dem Du den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste einträgst. Allerdings werden die Parameterlisten jetzt zum größten Teil sehr klein, da die Objektmethoden direkt auf die Objekteigenschaften zugreifen können! Es sollen nur Parameter übergeben werden, wenn die entsprechende Information nicht sinnvoll eine Eigenschaft des Objektes darstellt. Achte darauf, dass eine Klasse auch nur eine Instanz und nicht ganze Gruppen beschreibt. 
+Erstelle eine Konzeptzeichnung für das Gesamtbild, aus der sich schon viele Maße in Pixel entnehmen lassen. Erstelle weiterhin Detailzeichnungen für die Motive, für die Du Klassen entwirfst, und markiere auch deren lokalen Ursprungskoordinaten.
+Erstelle für jede Klasse ein kleines Blockdiagramm, in dem Du den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste einträgst. Allerdings werden die Parameterlisten jetzt zum größten Teil sehr klein, da die Objektmethoden direkt auf die Objekteigenschaften zugreifen können! Achte darauf, dass eine Klasse nur eine Instanz und nicht ganze Gruppen beschreibt. 
 
-# Produktion
-Implementiere die Klassen in eigenen Dateien und entferne den nun überflüssigen Code aus dem Hauptprogramm. Implementiere die Methoden zum Zeichnen und Bewegen als Objektmethoden in den Klassen. Du kannst teilweise leicht deine bereits erstellten Methoden in die Klassen verschieben und modifizieren. Das Hauptprogramm soll nicht mehr die Details der einzelnen Objekte kennen müssen um sie zu verwalten, sondern nur noch deren Methoden aufrufen.
-
-# Optimierung
-Der Hintergrund mit stillstehenden Objekten soll nur einmal bei Programmstart gezeichnet und dann gespeichert werden (siehe Hinweise unten). Hiermit kannst Du bei jedem Animationsframe den Hintergrund restaurieren ohne dass jedesmal aufwendige Zeichenbefehle abgearbeitet werden müssen nur um wieder den gleichen Hintergrund zu erzeugen.
-
-# Recherchehinweise
-- getImageData
-- putImageData
+### Produktion
+Implementiere die Klassen in eigenen Dateien. Implementiere die Methoden zum Zeichnen als Objektmethoden in den Klassen. Das Hauptprogramm soll den Hintergrund zeichnen, dann Objekte der Klassen erstellen und schließlich deren Zeichenmethoden aufrufen. 
 
 ## Teil 2
 Belebe deinen Ententeich durch Animation!  
@@ -27,11 +20,9 @@ Die Insekten sollen einfach zufällig über das Bild fliegen. Einige Vögel schw
 Der Hintergrund mit stillstehenden Objekten soll nur einmal bei Programmstart gezeichnet und dann gespeichert werden (siehe Hinweise unten). Hiermit kannst Du bei jedem Animationsframe den Hintergrund restaurieren ohne das jedesmal aufwendige Zeichenbefehle abgearbeitet werden müssen nur um wieder den gleichen Hintergrund zu erzeugen.
 
 ### Konzeption
-Erstelle für jede Klasse ein kleines Blockdiagramm, in dem Du den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste einträgst. Allerdings werden die Parameterlisten jetzt zum größten Teil sehr klein, da die Objektmethoden direkt auf die Objekteigenschaften zugreifen können! Es sollen nur Parameter übergeben werden, wenn die entsprechende Information nicht sinnvoll eine Eigenschaft des Objektes darstellt. Achte darauf, dass eine Klasse auch nur eine Instanz und nicht ganze Gruppen beschreibt. 
+Erstelle Aktivitätsdiagramme für die Bewegungsmethoden der Objekte!
 
-Erstelle vollständige Aktivitätsdiagramme für die Bewegungsmethoden der Objekte!
-
-# Produktion
+### Produktion
 Implementiere die Klassen in eigenen Dateien und entferne den nun überflüssigen Code aus dem Hauptprogramm. Implementiere die Methoden zum Zeichnen und Bewegen als Objektmethoden in den Klassen. Du kannst teilweise leicht deine bereits erstellten Methoden in die Klassen verschieben und modifizieren. Das Hauptprogramm soll nicht mehr die Details der einzelnen Objekte kennen müssen um sie zu verwalten, sondern nur noch deren Methoden aufrufen.
 
 # Optimierung
