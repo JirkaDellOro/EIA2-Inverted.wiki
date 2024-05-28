@@ -7,6 +7,7 @@
 [L04_Einkaufsliste_Datenstruktur](L04_Einkaufsliste_Datenstruktur)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 [L09_EntenteichClasses](L09_EntenteichClasses)  
+[L10_Ententeich: Polymorphie](L10.2_PolymorphieAnimation)  
 <!--
 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
