@@ -8,7 +8,7 @@
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
 [L09_EntenteichClasses](L09_EntenteichClasses)  
 [L10_Ententeich: Polymorphie](L10.2_PolymorphieAnimation)  
-[L11_Ententeich: Interaktion](L11_EntenteichInteraktion)  
+[L11_Ententeich: Interaktiv](L11_EntenteichInteraktiv)  
 <!--
 
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
