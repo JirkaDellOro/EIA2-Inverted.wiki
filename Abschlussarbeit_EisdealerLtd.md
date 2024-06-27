@@ -8,7 +8,7 @@ In einer kleinen Simulation kommen dann Kundis sichtbar zur Eisdiele und setzen 
 
 Die Kundis werden so dargestellt, dass man ihre Stimmung gut erkennen kann. Diese sinkt, wenn sie lange warten müssen, ob innerhalb oder außerhalb der Diele, den falschen Eisbecher erhalten oder die Preise zu hoch sind. Sie steigt, wenn sie schnell bedient werden. Fortlaufend werden die aktuellen Einnahmen seit Beginn der Simulation dargestellt.
 
-Die angebotenen Eissorten, Toppings und Saucen sind im Code in einer passenden Datenstruktur vorgehalten und werden dargestellt, so dass das Nutzeri damit interagieren kann. Es muss also möglich sein, das Angebot zu ändern nur durch Änderung dieser Datenstruktur, ohne weitere Änderungen im Code vornehmen zu müssen.
+Die angebotenen Eissorten, Toppings und Saucen sind im Code in einer passenden Datenstruktur vorgehalten und werden dargestellt, so dass das Nutzeri damit interagieren kann. Ebenso die entsprechenden Preise. Es muss also möglich sein, das Angebot zu ändern nur durch Änderung dieser Datenstruktur, ohne weitere Änderungen im Code vornehmen zu müssen.
 
 
 ## Hinweise und Tipps
