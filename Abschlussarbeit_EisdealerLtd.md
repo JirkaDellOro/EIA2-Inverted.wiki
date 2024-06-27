@@ -6,7 +6,7 @@ Die Sommer werden immer heißer, das treibt unschuldige Leute in die gierigen Ar
 
 In einer kleinen Simulation kommen dann Kundis sichtbar zur Eisdiele und setzen sich an die freien Plätze oder werden vom Nutzeri dorthin gebracht, wo sie dann Eisbecher mit unterschiedlichen Anzahlen von Eiskugeln verschiedener Sorten ggf. mit Saucen und Toppings bestellen. Dann ist es die Aufgabe des Nutzeris, diese Kunden mit den bestellten Eisbechern zu versorgen, diese also interaktiv zusammenzustellen und auszugeben. Die Kundis futtern schließlich langsam ihre Eisbecher, verlangen die Quittung, worauf das Nutzeri die Zahlung entgegen nimmt, und verschwinden wieder. Ist die Diele zu voll, müssen Kundis draußen warten. 
 
-Die Kundis werden so dargestellt, dass man ihre Stimmung gut erkennen kann. Diese sinkt, wenn sie lange warten müssen, ob innerhalb oder außerhalb der Diele, den falschen Eisbecher erhalten oder die Preise zu hoch sind. Sie steigt, wenn sie schnell bedient werden. Fortlaufend werden die aktuellen Einnahmen seit Beginn der Simulation dargestellt.
+Die Kundis werden so dargestellt, dass man ihre Stimmung gut erkennen kann. Diese sinkt, wenn sie lange warten müssen, ob innerhalb oder außerhalb der Diele, oder den falschen Eisbecher erhalten. Sie steigt, wenn sie schnell bedient werden. Fortlaufend werden die aktuellen Einnahmen seit Beginn der Simulation dargestellt.
 
 Die angebotenen Eissorten, Toppings und Saucen sind im Code in einer passenden Datenstruktur vorgehalten und werden dargestellt, so dass das Nutzeri damit interagieren kann. Ebenso die entsprechenden Preise. Es muss also möglich sein, das Angebot zu ändern nur durch Änderung dieser Datenstruktur, ohne weitere Änderungen im Code vornehmen zu müssen.
 
