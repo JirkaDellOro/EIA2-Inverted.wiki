@@ -1,4 +1,5 @@
 # Aufgabe
+- [x] Melde dich im Felixkurs an, der Zugangscode ist der Name der Programmiersprache, die wir verwenden
 - [x] Recherchiere: was ist
 - git
 - Github
