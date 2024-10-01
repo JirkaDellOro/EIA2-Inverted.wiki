@@ -14,7 +14,7 @@
 - [x] Melde deinen Steckbrief auf der Kursseite an: https://webuser.hs-furtwangen.de/~del/EIA2   
 -->
 - [x] Achte darauf, dass Du TypeScript und den ES-Linter in VSCode installiert hast und dass Du die Dateien tsconfig.json von diesem Repository in deines kopiert hast.
-- [x] Poste jetzt ein "Ich bin startklar" oder ähnliches in den Issue zu dieser Aufgabe: https://github.com/JirkaDellOro/EIA2-Inverted/issues/432. Ganz besonders würden wir uns dabei auch über ein paar Emojis freuen, eine Auswahl findest Du hier: [emoji-cheat-sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
+- [x] Poste jetzt ein "Ich bin startklar" oder ähnliches in den Issue zu dieser Aufgabe: https://github.com/JirkaDellOro/EIA2-Inverted/issues/452. Ganz besonders würden wir uns dabei auch über ein paar Emojis freuen, eine Auswahl findest Du hier: [emoji-cheat-sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
 - [x] Poste schließlich einen Link auf dein Repository in deinen persönlich Thread im Forum zum Praktikum deines Betreueris auf Felix.
 
 ## Hilfreiche Werkzeuge
