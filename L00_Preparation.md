@@ -1,4 +1,16 @@
 # Aufgabe
+- [x] Richtige deinen Arbeitsplatz ein
+- Set Up Git and GitHub: If you haven't already, [install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your laptop and desktop.
+- Create a free [GitHub account](https://github.com/join)
+- Verify that Git is detected by VS Code. Go to "Source Control" (usually in the left sidebar) to confirm.
+- On GitHub, create a new repository via your browser. Make sure it's empty or initialized with a README file.
+- Copy the repository's URL (found under "Clone or download").
+- In VS Code navigate to Source Control -> 3-Point-Menu -> Clone
+- Paste the repository URL you copied earlier.
+- Choose a local folder to clone into. This creates a local copy of the repository.
+- Start coding and making changes. You can save changes to the local repository by clicking on the "Source Control" icon, staging files, and committing them.
+- Once you've made a commit, click on the "Synchronize Changes" icon in the lower left or use the Command Palette (Ctrl + Shift + P / Cmd + Shift + P) and type Git: Push.
+- This will upload the changes to your GitHub repository.
 - [x] Beachte:
 - Alle für diesen Kurs wichtigen git- und Github-Operationen kannst Du direkt aus VSCode heraus ausführen, manches mit nur einem Klick. Es ist nicht erforderlich, weitere Software wie Github-Desktop oder Git-Kraken zu nutzen, die häufig zusätzliche Verwirrung stiften. Die Git-Unterstützung bringt VSCode standardmäßig mit, Du findest sie mit dem SourceControl-Symbol links. Untersuche dort das Drei-Punkte-Menü. Wenn sich etwas nicht gleich erschließt, schau hier nach: https://code.visualstudio.com/docs/editor/versioncontrol
 - Sei äußerst vorsichtig und bedacht beim Aufbau der Verzeichnisstruktur in deinem Repository. Unordnung und schlechte Namensgebung erhöhen massiv die kognitive Last im Umgang damit, das solltest Du dir dringend ersparen! Orientiere dich eng an der Struktur von [X00_Code](https://github.com/JirkaDellOro/EIA2-Inverted/tree/master/X00_Code).
