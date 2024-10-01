@@ -1,4 +1,8 @@
 # Aufgabe
+- [x] Recherchiere: was ist
+- git
+- Github
+und wozu ist das gut...
 - [x] Richtige deinen Arbeitsplatz ein
 - Set Up Git and GitHub: If you haven't already, [install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your laptop and desktop.
 - Create a free [GitHub account](https://github.com/join)
