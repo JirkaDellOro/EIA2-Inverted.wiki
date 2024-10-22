@@ -2,6 +2,7 @@
 [L00_Preparation](L00_Preparation)  
 [L01_Zufallsgedicht](L01_Zufallsgedicht)  
 [Übung: L01_Boxes](L01_Boxes)  
+[L02_EventInspector](L02_EventInspector)  
 
 <!--
 # Aufgaben S24
