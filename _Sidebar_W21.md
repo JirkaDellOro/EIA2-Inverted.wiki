@@ -5,6 +5,7 @@
 [L02_EventInspector](L02_EventInspector)  
 [L03_Aufgabenliste_Formular](L03_Aufgabenliste_Formular)  
 [L04_Aufgabenliste_Datenstruktur](L04_Aufgabenliste_Datenstruktur)  
+[L05_Client](L05_Client)  
 
 <!--
 # Aufgaben S24
