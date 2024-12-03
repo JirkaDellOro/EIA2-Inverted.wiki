@@ -8,6 +8,7 @@
 [L05_Client](L05_Client)  
 [L06_DatabaseServer](L06_DatabaseServer)  
 [L08.1_GenerativeKunst](L08.1_GenerativeKunst)  
+[L08.2_Vogelhaus: Canvas](L08.2_Vogelhaus)  
 
 <!--
 # Aufgaben S24
